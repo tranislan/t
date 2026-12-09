@@ -605,8 +605,6 @@ https://rp.tactivemedia.com/watantv_source/live/playlist.m3u8
 http://sb.err.ee/live/etv.m3u8
 #EXTINF:-1 tvg-name="ETV2" tvg-logo="https://i.imgur.com/fUjGHDa.png" tvg-id="ETV2.ee" tvg-chno="2" tvg-country="EE" group-title="Estonia",ETV2 Ⓖ
 http://sb.err.ee/live/etv2.m3u8
-#EXTINF:-1 tvg-name="ETV+" tvg-logo="https://i.imgur.com/YAubPlU.png" tvg-id="ETVPlus.ee" tvg-chno="3" tvg-country="EE" group-title="Estonia",ETV+ Ⓖ
-http://sb.err.ee/live/etvpluss.m3u8
 #EXTINF:-1 tvg-name="Riigikogu" tvg-logo="https://i.imgur.com/7uWaZLF.png" tvg-id="Riigikogu.ee" tvg-chno="4" tvg-country="EE" group-title="Estonia",Riigikogu
 https://router.euddn.net/862366dd346d6b6392d5231546f3d179/smil:rk_live_1.smil/playlist.m3u8?c=8005
 #EXTINF:-1 tvg-name="Taevas TV7" tvg-logo="https://i.imgur.com/usXedIj.png" tvg-id="TaevasTV7.fi" tvg-chno="5" tvg-country="EE" group-title="Estonia",Taevas TV7
@@ -835,6 +833,156 @@ https://swrrpd-hls.akamaized.net/hls/live/2018676/swrrpd/master.m3u8
 https://wdrfs247.akamaized.net/hls/live/681509/wdr_msl4_fs247/index.m3u8
 #EXTINF:-1 tvg-name="NDR International" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Logo_NDR_Fernsehen_2017.svg/500px-Logo_NDR_Fernsehen_2017.svg.png" tvg-id="NDRFernsehenInternational.de" tvg-chno="1" tvg-country="DE" group-title="Germany",NDR International
 https://ndrint.akamaized.net/hls/live/2020766/ndr_int/index.m3u8
+#EXTINF:-1 group-title="Germany",SKY Bundesliga 2 HD
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/101
+#EXTINF:-1 group-title="Germany",SKY Bundesliga 3 HD
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/102
+#EXTINF:-1 group-title="Germany",SKY Sport 1 HD
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/103
+#EXTINF:-1 group-title="Germany",SKY Sport 2 HD
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/104
+#EXTINF:-1 group-title="Germany",SKY Sport 3 HD
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/105
+#EXTINF:-1 group-title="Germany",SKY Sport 4 HD
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/106
+#EXTINF:-1 group-title="Germany",SKY Sport Austria HD
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/107
+#EXTINF:-1 group-title="Germany",Sport 1 +
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/110
+#EXTINF:-1 group-title="Germany",Sportdigital
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/111
+#EXTINF:-1 group-title="Germany",SKY Sport Austria 3 HD
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/112
+#EXTINF:-1 group-title="Germany",SKY Sport Austria 2 HD
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/113
+#EXTINF:-1 group-title="Germany",TR Sports 1 HD
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/114
+#EXTINF:-1 group-title="Germany",TR Sports 2 HD
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/115
+#EXTINF:-1 group-title="Germany",TR Sports 3 HD
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/116
+#EXTINF:-1 group-title="Germany",TR Sports 4 HD
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/117
+#EXTINF:-1 group-title="Germany",BG Diema Sport
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/118
+#EXTINF:-1 group-title="Germany",BG Diema Sport 2
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/119
+#EXTINF:-1 group-title="Germany",BG Nova Sport HD
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/120
+#EXTINF:-1 group-title="Germany",HR Arena Sport 2
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/121
+#EXTINF:-1 group-title="Germany",HR Arena Sport 3
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/122
+#EXTINF:-1 group-title="Germany",HR Arena Sport 4
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/123
+#EXTINF:-1 group-title="Germany",HR Arena Sport 5
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/124
+#EXTINF:-1 group-title="Germany",HR Arena Sport 1
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/125
+#EXTINF:-1 group-title="Germany",SR Arena Sport 1
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/126
+#EXTINF:-1 group-title="Germany",SR Arena Sport 2
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/127
+#EXTINF:-1 group-title="Germany",SR Arena Sport 3
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/128
+#EXTINF:-1 group-title="Germany",SR Arena Sport 4
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/129
+#EXTINF:-1 group-title="Germany",SR Arena Sport 5
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/130
+#EXTINF:-1 group-title="Germany",Sportklub 6
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/131
+#EXTINF:-1 group-title="Germany",Sportklub 5
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/132
+#EXTINF:-1 group-title="Germany",Sportklub 3
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/133
+#EXTINF:-1 group-title="Germany",Sportklub 2
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/134
+#EXTINF:-1 group-title="Germany",Sportklub 1
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/135
+#EXTINF:-1 group-title="Germany",Sportklub 4
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/136
+#EXTINF:-1 group-title="Germany",Sports 9
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/140
+#EXTINF:-1 group-title="Germany",Sports 8
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/141
+#EXTINF:-1 group-title="Germany",Sports 7
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/142
+#EXTINF:-1 group-title="Germany",Sports 6
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/143
+#EXTINF:-1 group-title="Germany",Sports 5
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/144
+#EXTINF:-1 group-title="Germany",Sports 4
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/145
+#EXTINF:-1 group-title="Germany",Sports 3
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/146
+#EXTINF:-1 group-title="Germany",Sports 2
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/147
+#EXTINF:-1 group-title="Germany",Sports 10
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/148
+#EXTINF:-1 group-title="Germany",Sports 1
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/149
+#EXTINF:-1 group-title="Germany",UK Channel 4 HD
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/150
+#EXTINF:-1 group-title="Germany",UK Channel 5 HD
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/151
+#EXTINF:-1 group-title="Germany",UK ITV 1
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/152
+#EXTINF:-1 group-title="Germany",UK ITV 2
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/153
+#EXTINF:-1 group-title="Germany",UK ITV 3
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/154
+#EXTINF:-1 group-title="Germany",UK BBC 1
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/155
+#EXTINF:-1 group-title="Germany",UK BBC 2
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/156
+#EXTINF:-1 group-title="Germany",UK Manchester United TV
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/157
+#EXTINF:-1 group-title="Germany",UK SKY Sports Action HD
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/158
+#EXTINF:-1 group-title="Germany",UK SKY Sports Arena HD
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/159
+#EXTINF:-1 group-title="Germany",UK SKY Sports Cricket HD
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/160
+#EXTINF:-1 group-title="Germany",UK SKY Sports F1
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/161
+#EXTINF:-1 group-title="Germany",UK SKY Sports Football
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/162
+#EXTINF:-1 group-title="Germany",UK SKY Sports Main Event
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/163
+#EXTINF:-1 group-title="Germany",UK SKY Sports Mix
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/164
+#EXTINF:-1 group-title="Germany",UK SKY Sports News
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/165
+#EXTINF:-1 group-title="Germany",UK SKY Sports Premier League
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/166
+#EXTINF:-1 group-title="Germany",UK SKY Sports GOLF HD
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/167
+#EXTINF:-1 group-title="Germany",BT Sport 2
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/82
+#EXTINF:-1 group-title="Germany",BT Sport 3
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/83
+#EXTINF:-1 group-title="Germany",BT Sport ESPN
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/84
+#EXTINF:-1 group-title="Germany",Digi Sport 1
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/85
+#EXTINF:-1 group-title="Germany",Digi Sport 2
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/86
+#EXTINF:-1 group-title="Germany",Digi Sport 3
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/87
+#EXTINF:-1 group-title="Germany",Digi Sport 4
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/88
+#EXTINF:-1 group-title="Germany",HR Arena Sport 6
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/89
+#EXTINF:-1 group-title="Germany",PT Sport TV 3
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/191
+#EXTINF:-1 group-title="Germany",PT Sport TV 1
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/189
+#EXTINF:-1 group-title="Germany",PT Sport TV 2
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/190
+#EXTINF:-1 group-title="Germany",PT Sport TV 4
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/192
+#EXTINF:-1 group-title="Germany",PT Sport TV 5
+http://144.76.86.51:57060/stalker/zacj5NaQuQ7P3oPI/193
 #EXTINF:-1 tvg-name="ERT 1" tvg-logo="https://i.imgur.com/WWMe8IY.png" tvg-id="ERT1.gr" tvg-chno="1" tvg-country="GR" group-title="Greece",ERT 1 Ⓖ
 https://ert-live.siliconweb.com/bpk-tv/ERT1/default/index.mpd
 #EXTINF:-1 tvg-name="ERT 2" tvg-logo="https://i.imgur.com/pcusPFl.png" tvg-id="ERT2.gr" tvg-chno="2" tvg-country="GR" group-title="Greece",ERT 2 Ⓖ
@@ -3231,8 +3379,6 @@ https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/minimaxy/userg
 https://stream1.antenaplay.ro/live/MireasaExtra/playlist.m3u8
 #EXTINF:-1 tvg-id="MireasaExtra.ro@SD" group-title="Romania",Mireasa Extra
 rtmp://stream1.antenaplay.ro/live/MireasaExtra
-#EXTINF:-1 tvg-id="MireasaPlus.ro@SD" group-title="Romania",Mireasa+ (480p)
-https://live77cdn2.antenaplay.ro/live2_mireasadoi/live2_mireasadoi.m3u8
 #EXTINF:-1 tvg-id="MISATV.ro@SD" group-title="Romania",MISA TV (720p)
 https://vidl.misatv.ro:5050/MSTV/romanian_720p_baseline/playlist.m3u8
 #EXTINF:-1 tvg-id="MISATV.ro@Czech" group-title="Romania",MISA TV Czech (576i) [Not 24/7]
@@ -3332,9 +3478,9 @@ https://stream1.antenaplay.ro/zurtv/rfmprem/chunklist.m3u8
 https://live.sangeorztv.ro:8443/live/index.m3u8?cookieCheck=1
 #EXTINF:-1 tvg-id="SensTV.ro@SD" group-title="Romania",Sens TV (576i)
 https://live.senstv.ro/live/senstv_1080p/chunklist.m3u8
-#EXTINF:-1 tvg-id="SkyShowtime1.ro@HD" group-title="Romania",SkyShowtime 1
+#EXTINF:-1 tvg-id="SkyShowtime1.ro@HD" group-title="Romania",SkyShowtime 1 - Piki Piki
 https://rundle.tv/proxy5.php?src=https%3A%2F%2Fthor1.syndula001.cfd%2Fschi1%2Fusergendxn430rnd-got.htm
-#EXTINF:-1 tvg-id="SkyShowtime2.ro@HD" group-title="Romania",SkyShowtime 2
+#EXTINF:-1 tvg-id="SkyShowtime2.ro@HD" group-title="Romania",SkyShowtime 2 - Riki Miki
 https://rundle.tv/proxy5.php?src=https%3A%2F%2Fthor1.syndula001.cfd%2Fschi2%2Fusergendxj85trnd-got.htm
 #EXTINF:-1 tvg-id="SmartRadio.ro@SD" group-title="Romania",Smart Radio (576p)
 https://streamw.m.ro/Regie/radio.stream/chunklist.m3u8
@@ -3368,8 +3514,6 @@ http://83.103.149.75:8085/udp/239.30.0.9:4000
 https://hls01ns.antenaplay.ro/hls/tralala-desene-animate-hd/index.m3u8
 #EXTINF:-1 tvg-id="TraLaLaTV.ro@SD" group-title="Romania",TraLaLa TV
 https://hls01ns.antenaplay.ro/hls/tralala-hd/index.m3u8
-#EXTINF:-1 tvg-id="TravelMix.ro@SD" group-title="Romania",Travel Mix
-https://hls02ns.antenaplay.ro/hls/travel-mix-hd/index.m3u8
 #EXTINF:-1 tvg-id="TravelMix4K.ro@SD" group-title="Romania",Travel Mix 4K (576i)
 http://91.235.165.117:8001/play/a08c/index.m3u8
 #EXTINF:-1 tvg-id="TrinitasTV.ro@SD" group-title="Romania",Trinitas TV (576i)
@@ -3708,16 +3852,10 @@ https://ap02.iqplay.tv:8082/iqb8002/somc131/playlist.m3u8
 https://cd198.anystream.uk:9092/iqapp/s4ne/playlist.m3u8
 #EXTINF:-1 tvg-name="Somaliland National TV" tvg-logo="https://i.imgur.com/FIuQNWN.png" tvg-id="SomalilandNationalTV.so" tvg-country="SO" group-title="Somalia",Somaliland National TV Ⓨ
 https://www.youtube.com/c/SLNTVLIVESTREAM/live
-#EXTINF:-1 tvg-name="La 1" tvg-logo="https://i.imgur.com/NbesiPn.png" tvg-id="La1.es" tvg-chno="1" tvg-country="ES" group-title="Spain",La 1
-https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8
-#EXTINF:-1 tvg-name="La 2" tvg-logo="https://i.imgur.com/DmuTwDw.png" tvg-id="La2.es" tvg-chno="2" tvg-country="ES" group-title="Spain",La 2
-https://rtvelivestream.rtve.es/rtvesec/la2/la2_main_dvr.m3u8
 #EXTINF:-1 tvg-name="24h" tvg-logo="https://i.imgur.com/ZKR2jKr.png" tvg-id="24h.es" tvg-chno="7" tvg-country="ES" group-title="Spain",24h
 https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8
 #EXTINF:-1 tvg-name="tdp" tvg-logo="https://i.imgur.com/HliegRJ.png" tvg-id="tdp.es" tvg-chno="8" tvg-country="ES" group-title="Spain",tdp
 https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8
-#EXTINF:-1 tvg-name="clan" tvg-logo="https://i.imgur.com/38xIfQ3.png" tvg-id="clan.es" tvg-chno="9" tvg-country="ES" group-title="Spain",clan
-https://rtvelivestream.rtve.es/rtvesec/clan/clan_main_dvr.m3u8
 #EXTINF:-1 tvg-name="TVE Internacional Europe-Asia" tvg-logo="https://i.imgur.com/ow1HArj.png" tvg-id="TVEInternacionalEuropeAsia.es" tvg-chno="10" tvg-country="ES" group-title="Spain",TVE Internacional Europe-Asia
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_eu_main_dvr_1080.m3u8
 #EXTINF:-1 tvg-name="Atreseries" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/atreseries-es.png" tvg-id="Atreseries.es" tvg-chno="14" tvg-country="ES" group-title="Spain",Atreseries Ⓢ
@@ -3742,28 +3880,12 @@ https://streaming013.gestec-video.com/hls/negociostv.m3u8
 https://tsw.streamingwebtv24.it:1936/inteccdn1/inteccdn1/playlist.m3u8
 #EXTINF:-1 tvg-name="BOM Cine" tvg-logo="https://i.imgur.com/cqhofMU.png" tvg-id="BomCine.es" tvg-chno="26" tvg-country="ES" group-title="Spain",BOM Cine
 https://tsw.streamingwebtv24.it:1936/inteccdn3/inteccdn3/playlist.m3u8
-#EXTINF:-1 tvg-name="Antena 3" tvg-logo="https://i.imgur.com/j3SP4BS.png" tvg-id="Antena3.es" tvg-chno="3" tvg-country="ES" group-title="Spain",Antena 3
-http://177.10.184.193:8000/play/a06a/index.m3u8
-#EXTINF:-1 tvg-name="Cuatro" tvg-logo="https://i.imgur.com/zROxNap.png" tvg-id="Cuatro.es" tvg-chno="4" tvg-country="ES" group-title="Spain",Cuatro
-https://livehlsdai-i.akamaihd.net/hls/live/571643/cuatro/bitrate_1.m3u8
-#EXTINF:-1 tvg-name="Telecinco" tvg-logo="https://i.imgur.com/JECsKdk.png" tvg-id="Telecinco.es" tvg-chno="5" tvg-country="ES" group-title="Spain",Telecinco
-https://livehlsdai-i.akamaihd.net/hls/live/571640/telecinco/bitrate_1.m3u8
-#EXTINF:-1 tvg-name="La Sexta" tvg-logo="https://i.imgur.com/b59MxgM.png" tvg-id="LaSexta.es" tvg-chno="6" tvg-country="ES" group-title="Spain",La Sexta
-http://a3live-lh.akamaihd.net/i/lasexta_1@35272/master.m3u8
 #EXTINF:-1 tvg-name="Neox" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/neox-es.png" tvg-id="Neox.es" tvg-chno="11" tvg-country="ES" group-title="Spain",Neox Ⓢ
 http://a3live-lh.akamaihd.net/i/nxhds/geoneox_1@35261/master.m3u8
 #EXTINF:-1 tvg-name="Mega" tvg-logo="https://i.imgur.com/Udrt2eK.png" tvg-id="Mega.es" tvg-chno="13" tvg-country="ES" group-title="Spain",Mega Ⓢ
 http://a3live-lh.akamaihd.net/i/mghds/geomega_1@328914/master.m3u8
-#EXTINF:-1 tvg-name="FDF" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/fdf-es.png" tvg-id="FactoriadeFiccion.es" tvg-chno="15" tvg-country="ES" group-title="Spain",FDF
-https://mdslivehls-i.akamaihd.net/hls/live/571650/fdf/bitrate_1.m3u8
-#EXTINF:-1 tvg-name="Boing" tvg-logo="https://i.imgur.com/nUYuCAP.png" tvg-id="Boing.es" tvg-chno="18" tvg-country="ES" group-title="Spain",Boing
-https://mdslivehls-i.akamaihd.net/hls/live/571647/boing/bitrate_1.m3u8
-#EXTINF:-1 tvg-name="Telemadrid" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/TeleMadrid.svg/500px-TeleMadrid.svg.png" tvg-id="Telemadrid.es" tvg-chno="1" tvg-country="ES" group-title="Spain",Telemadrid
-https://telemadrid-23-secure2.akamaized.net/master.m3u8
 #EXTINF:-1 tvg-name="La Otra" tvg-logo="https://i.imgur.com/W1UZyXH.png" tvg-id="LaOtra.es" tvg-chno="2" tvg-country="ES" group-title="Spain",La Otra
 https://laotra-1-23-secure2.akamaized.net/master.m3u8
-#EXTINF:-1 tvg-name="Canal Sur Andalucía" tvg-logo="https://i.imgur.com/WcVOXPr.png" tvg-id="CanalSurAndalucia.es" tvg-chno="3" tvg-country="ES" group-title="Spain",Canal Sur Andalucía
-https://d4oe4cnrgi9c9.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-name="La 8 Mediterráneo" tvg-logo="https://graph.facebook.com/la8mediterraneo/picture?width=200&height=200" tvg-id="La8Mediterraneo.es" tvg-chno="5" tvg-country="ES" group-title="Spain",La 8 Mediterráneo
 https://newscript.gestec-video.com/hls/8TVEVENTOS.m3u8
 #EXTINF:-1 tvg-name="Televisión Canaria" tvg-logo="https://i.imgur.com/68LNS8e.png" tvg-id="TVCanaria.es" tvg-chno="6" tvg-country="ES" group-title="Spain",Televisión Canaria Ⓨ
@@ -3808,6 +3930,354 @@ https://ztnr.rtve.es/ztnr/5468585.m3u8
 https://cloud2.streaminglivehd.com:1936/liratv/liratv/playlist.m3u8
 #EXTINF:-1 tvg-id="ROTVValencia.es@SD" group-title="Spain",ROTV Valencia (720p)
 https://rotv.romediavalencia.com:3839/live/rotvlive.m3u8
+#EXTINF:0 group-title="Spain",BEIN SPORTS ESPANAA FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/45454
+#EXTINF:0 group-title="Spain",7 RM FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/30148
+#EXTINF:0 group-title="Spain",13 TV HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/142724
+#EXTINF:0 group-title="Spain",24 Horas
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/52899
+#EXTINF:0 group-title="Spain",8TV Madrid
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/77440
+#EXTINF:0 group-title="Spain",A&E HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/22099
+#EXTINF:0 group-title="Spain",acia TV
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/77444
+#EXTINF:0 group-title="Spain",AMC FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/1068
+#EXTINF:0 group-title="Spain",ANDALUCIA TV HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/22694
+#EXTINF:0 group-title="Spain" tvg-id="Antena3.es" tvg-logo="https://i.imgur.com/j3SP4BS.png" tvg-name="Antena 3" tvg-country="ES" tvg-chno="3",ANTENA 3 HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/1066
+#EXTINF:0 group-title="Spain",ARAGON TV HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/1065
+#EXTINF:0 group-title="Spain",AXN FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/1060
+#EXTINF:0 group-title="Spain",Axn Spain
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/30167
+#EXTINF:0 group-title="Spain",AXN White FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/1061
+#EXTINF:0 group-title="Spain",Baby TV HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/1059
+#EXTINF:0 group-title="Spain",Barca TV HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/1058
+#EXTINF:0 group-title="Spain",BarçaTV
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/25653
+#EXTINF:0 group-title="Spain",BE MAD HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/1055
+#EXTINF:0 group-title="Spain",BeiN Laliga FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/3701z
+#EXTINF:0 group-title="Spain",BEIN LIGA 2
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/142730
+#EXTINF:0 group-title="Spain",beIN Sport FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/37014
+#EXTINF:0 group-title="Spain",BEIN SPORTS LA LIGA FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/45458
+#EXTINF:0 group-title="Spain",BLAZE HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/1053
+#EXTINF:0 group-title="Spain" tvg-id="Boing.es" tvg-logo="https://i.imgur.com/nUYuCAP.png" tvg-name="Boing" tvg-country="ES" tvg-chno="18",Boing HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/1051
+#EXTINF:0 group-title="Spain",CALLE 13 FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/1047
+#EXTINF:0 group-title="Spain",CANAL 24 HORAS
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/45464
+#EXTINF:0 group-title="Spain",CANAL 26 HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/45495
+#EXTINF:0 group-title="Spain",CANAL COCINA HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/1045
+#EXTINF:0 group-title="Spain",Canal de Casa HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/1043
+#EXTINF:0 group-title="Spain",CANAL ODISEA
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/25649
+#EXTINF:0 group-title="Spain",CANAL ORBE 21
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/45465
+#EXTINF:0 group-title="Spain",CANAL PANDA
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/1041
+#EXTINF:0 group-title="Spain" tvg-id="CanalSurAndalucia.es" tvg-logo="https://i.imgur.com/WcVOXPr.png" tvg-name="Canal Sur Andalucía" tvg-country="ES" tvg-chno="3",Canal Sur Andalucia HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/1040
+#EXTINF:0 group-title="Spain",Canal Sur FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/30174
+#EXTINF:0 group-title="Spain",CAZA Y PESCA FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/1038
+#EXTINF:0 group-title="Spain",CBN
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/77517
+#EXTINF:0 group-title="Spain",Cine Espanol
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/25634
+#EXTINF:0 group-title="Spain" tvg-id="clan.es" tvg-logo="https://i.imgur.com/38xIfQ3.png" tvg-name="clan" tvg-country="ES" tvg-chno="9",CLAN HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/1036
+#EXTINF:0 group-title="Spain",CLASSICA HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/25647
+#EXTINF:0 group-title="Spain",CMM TV
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/30177
+#EXTINF:0 group-title="Spain",COCINA
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/45480
+#EXTINF:0 group-title="Spain",Comedia HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/77523
+#EXTINF:0 group-title="Spain",COMEDY CENTRAL FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/1033
+#EXTINF:0 group-title="Spain",COSMO FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/1031
+#EXTINF:0 group-title="Spain",Crimen Investigacion
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/22662
+#EXTINF:0 group-title="Spain" tvg-id="Cuatro.es" tvg-logo="https://i.imgur.com/zROxNap.png" tvg-name="Cuatro" tvg-country="ES" tvg-chno="4",CUATRO HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/1027
+#EXTINF:0 group-title="Spain",DISCOVERY CHANNEL HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/1023
+#EXTINF:0 group-title="Spain",DISCOVERY MAX
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/45496
+#EXTINF:0 group-title="Spain",Disney Channel FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/22093
+#EXTINF:0 group-title="Spain",Disney XD HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/1019
+#EXTINF:0 group-title="Spain",Divinity HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/1018
+#EXTINF:0 group-title="Spain",DKISS HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/1017
+#EXTINF:0 group-title="Spain",DMAX HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/1016
+#EXTINF:0 group-title="Spain",Energy HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/1014
+#EXTINF:0 group-title="Spain",Esperanza TV
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/22695
+#EXTINF:0 group-title="Spain",ESPN
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/45494
+#EXTINF:0 group-title="Spain",EUROSPORT 1 FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/1008
+#EXTINF:0 group-title="Spain",EUROSPORT 2 HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/1006
+#EXTINF:0 group-title="Spain",ExtraMadura TV
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/30189
+#EXTINF:0 group-title="Spain",EXTREMADURA
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/169705
+#EXTINF:0 group-title="Spain" tvg-id="FactoriadeFiccion.es" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/fdf-es.png" tvg-name="FDF" tvg-country="ES" tvg-chno="15",FDF HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/1005
+#EXTINF:0 group-title="Spain",FOX FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/998
+#EXTINF:0 group-title="Spain",FOX LIFE FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/1000
+#EXTINF:0 group-title="Spain",Fox News Channel
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/999
+#EXTINF:0 group-title="Spain",Galicia TV HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/22658
+#EXTINF:0 group-title="Spain",GARAGE TV HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/994
+#EXTINF:0 group-title="Spain",GOL TV HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/989
+#EXTINF:0 group-title="Spain",Historia FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/987
+#EXTINF:0 group-title="Spain",HOLLYWOOD FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/984
+#EXTINF:0 group-title="Spain",IBERALIA 100% CAZA HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/981
+#EXTINF:0 group-title="Spain",IBERALIA TV HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/978
+#EXTINF:0 group-title="Spain" tvg-id="La1.es" tvg-logo="https://i.imgur.com/NbesiPn.png" tvg-name="La 1" tvg-country="ES" tvg-chno="1",LA 1 FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/976
+#EXTINF:0 group-title="Spain" tvg-id="La2.es" tvg-logo="https://i.imgur.com/DmuTwDw.png" tvg-name="La 2" tvg-country="ES" tvg-chno="2",LA 2 FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/974
+#EXTINF:0 group-title="Spain",La Liga BAR FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/971
+#EXTINF:0 group-title="Spain" tvg-id="LaSexta.es" tvg-logo="https://i.imgur.com/b59MxgM.png" tvg-name="La Sexta" tvg-country="ES" tvg-chno="6",LA SEXTA FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/972
+#EXTINF:0 group-title="Spain",LA UNA 1 HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/45462
+#EXTINF:0 group-title="Spain",LALIGA TV BAR HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/970
+#EXTINF:0 group-title="Spain",LIGA 123 HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/45483
+#EXTINF:0 group-title="Spain",LIGA CAMPEONES
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/77576
+#EXTINF:0 group-title="Spain",MEGA HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/894
+#EXTINF:0 group-title="Spain",Mezzo Live FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/892
+#EXTINF:0 group-title="Spain",MOVISTAR ACCION HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/965
+#EXTINF:0 group-title="Spain",MOVISTAR Alquiler 1 HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/964
+#EXTINF:0 group-title="Spain",MOVISTAR Alquiler 2 HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/963
+#EXTINF:0 group-title="Spain",MOVISTAR Alquiler 3 HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/962
+#EXTINF:0 group-title="Spain",MOVISTAR Alquiler 4
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/961
+#EXTINF:0 group-title="Spain",MOVISTAR Alquiler 5 HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/960
+#EXTINF:0 group-title="Spain",MOVISTAR Alquiler 6 HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/959
+#EXTINF:0 group-title="Spain",MOVISTAR Alquiler 7 HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/30158
+#EXTINF:0 group-title="Spain",MOVISTAR Alquiler 8 HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/30159
+#EXTINF:0 group-title="Spain",MOVISTAR Alquiler 9 HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/30160
+#EXTINF:0 group-title="Spain",MOVISTAR Alquiler 10
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/30142
+#EXTINF:0 group-title="Spain",Movistar Alquiler Multivision 1 HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/142725
+#EXTINF:0 group-title="Spain",Movistar Alquiler Multivision 2 HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/142726
+#EXTINF:0 group-title="Spain",MOVISTAR Cine Doc&Roll HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/956
+#EXTINF:0 group-title="Spain",MOVISTAR CINE ESPA
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/958
+#EXTINF:0 group-title="Spain",MOVISTAR CINE ESPANOL HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/45471
+#EXTINF:0 group-title="Spain",MOVISTAR COMEDIA HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/954
+#EXTINF:0 group-title="Spain",MOVISTAR DCINE
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/22088
+#EXTINF:0 group-title="Spain",MOVISTAR DEPORTE 1 HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/950
+#EXTINF:0 group-title="Spain",MOVISTAR Deportes 2 HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/949
+#EXTINF:0 group-title="Spain",MOVISTAR Deportes 3 HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/948
+#EXTINF:0 group-title="Spain",MOVISTAR Deportes 4 HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/947
+#EXTINF:0 group-title="Spain",MOVISTAR Deportes 5 HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/946
+#EXTINF:0 group-title="Spain",MOVISTAR Deportes FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/943
+#EXTINF:0 group-title="Spain",MOVISTAR Disney JR HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/1020
+#EXTINF:0 group-title="Spain",MOVISTAR DRAMA HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/939
+#EXTINF:0 group-title="Spain",MOVISTAR ESTRENOS HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/937
+#EXTINF:0 group-title="Spain",MOVISTAR F1 FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/45492
+#EXTINF:0 group-title="Spain",MOVISTAR FORMULA 1
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/935
+#EXTINF:0 group-title="Spain",MOVISTAR Futbol HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/22723
+#EXTINF:0 group-title="Spain",MOVISTAR GOLF HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/933
+#EXTINF:0 group-title="Spain",Movistar La Liga HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/915
+#EXTINF:0 group-title="Spain",MOVISTAR Laliga 1 FHD (event only)
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/30225
+#EXTINF:0 group-title="Spain",MOVISTAR Laliga 2 (event only)
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/30227
+#EXTINF:0 group-title="Spain",MOVISTAR Laliga 3 (event only)
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/40620
+#EXTINF:0 group-title="Spain",MOVISTAR Laliga 4 (event only)
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/30230
+#EXTINF:0 group-title="Spain",MOVISTAR Laliga 5 (event only)
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/30231
+#EXTINF:0 group-title="Spain",MOVISTAR Laliga 10 HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/928
+#EXTINF:0 group-title="Spain",MOVISTAR Liga Campeones HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/25613
+#EXTINF:0 group-title="Spain",MOVISTAR Liga de Campeones 1 FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/911
+#EXTINF:0 group-title="Spain",MOVISTAR LIGA DE CAMPEONES 2
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/909
+#EXTINF:0 group-title="Spain",MOVISTAR MotoGP HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/45493
+#EXTINF:0 group-title="Spain",MOVISTAR SERIES FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/899
+#EXTINF:0 group-title="Spain",MOVISTAR SERIES MANIA FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/897
+#EXTINF:0 group-title="Spain",MOVISTAR Series Xtra HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/77635
+#EXTINF:0 group-title="Spain",MOVISTAR TAQUILLA 1 HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/45499
+#EXTINF:0 group-title="Spain",MOVISTAR TAQUILLA 2 HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/45500
+#EXTINF:0 group-title="Spain",MOVISTAR TAQUILLA 3 HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/45501
+#EXTINF:0 group-title="Spain",MOVISTAR TAQUILLA 4 HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/45502
+#EXTINF:0 group-title="Spain",MOVISTAR TAQUILLA 5 HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/45503
+#EXTINF:0 group-title="Spain",MOVISTAR TAQUILLA 6 HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/45504
+#EXTINF:0 group-title="Spain",MOVISTAR TAQUILLA 8 HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/45506
+#EXTINF:0 group-title="Spain",MOVISTAR Taquilla 9 HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/45507
+#EXTINF:0 group-title="Spain",Multi deporte HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/884
+#EXTINF:0 group-title="Spain",MultiDeportes 2 HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/169704
+#EXTINF:0 group-title="Spain",Music Top
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/142736
+#EXTINF:0 group-title="Spain",NAT GEO FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/880
+#EXTINF:0 group-title="Spain",NAT GEO WILD FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/881
+#EXTINF:0 group-title="Spain",NEOX HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/878
+#EXTINF:0 group-title="Spain",NICK JR
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/876
+#EXTINF:0 group-title="Spain",NICKELODEON HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/29310
+#EXTINF:0 group-title="Spain",NON STOP PEOPLE
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/25611
+#EXTINF:0 group-title="Spain",NOVA HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/872
+#EXTINF:0 group-title="Spain",ODISEA HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/870
+#EXTINF:0 group-title="Spain",Orbe 21
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/30262
+#EXTINF:0 group-title="Spain",Panda HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/25610
+#EXTINF:0 group-title="Spain",Paramount Channel HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/868
+#EXTINF:0 group-title="Spain",Real Madrid TV HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/864
+#EXTINF:0 group-title="Spain",RTV Ceuta
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/25607
+#EXTINF:0 group-title="Spain",SUNDANCE HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/854
+#EXTINF:0 group-title="Spain",SYFY FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/852
+#EXTINF:0 group-title="Spain",TCM FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/849
+#EXTINF:0 group-title="Spain",TELECICNO HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/145015
+#EXTINF:0 group-title="Spain" tvg-id="Telecinco.es" tvg-logo="https://i.imgur.com/JECsKdk.png" tvg-name="Telecinco" tvg-country="ES" tvg-chno="5",TELECINCO HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/847
+#EXTINF:0 group-title="Spain",TELEDEPORTE HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/845
+#EXTINF:0 group-title="Spain" tvg-id="Telemadrid.es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/TeleMadrid.svg/500px-TeleMadrid.svg.png" tvg-name="Telemadrid" tvg-country="ES" tvg-chno="1",TELEMADRID HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/844
+#EXTINF:0 group-title="Spain",TELESUR HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/843
+#EXTINF:0 group-title="Spain",TEN
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/842
+#EXTINF:0 group-title="Spain",TNT FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/840
+#EXTINF:0 group-title="Spain",TOROS FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/1082
+#EXTINF:0 group-title="Spain",TRECE
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/1081
+#EXTINF:0 group-title="Spain",TV GALICIA HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/30273
+#EXTINF:0 group-title="Spain",TV3 HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/25605
+#EXTINF:0 group-title="Spain",TVE 24H
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/77702
+#EXTINF:0 group-title="Spain",TVE CLAN
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/45497
+#EXTINF:0 group-title="Spain",TVE INTERNACIONAL
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/1080
+#EXTINF:0 group-title="Spain",TVE La 1 HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/77703
+#EXTINF:0 group-title="Spain",TVE La 2 HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/77705
+#EXTINF:0 group-title="Spain",VH1
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/25604
+#EXTINF:0 group-title="Spain",VIAJAR FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/1078
+#EXTINF:0 group-title="Spain",XTRM HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/1073
+#EXTINF:0 group-title="Spain",VOD: FR VIP Dark Forces: Shadow People (2018)
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/166252
+#EXTINF:0 group-title="Spain",VOD: FR VIP Horrible Histories: The Movie - Rotten Romans - 2019
+http://driptvs.com:8080/iptv4best.com/iptv4best.com01z/165971
 #EXTINF:-1 tvg-name="SVT 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/SVT1_logo_2016.svg/960px-SVT1_logo_2016.svg.png" tvg-id="SVT1.se" tvg-chno="1" tvg-country="SE" group-title="Sweden",SVT 1 Ⓖ
 https://svt-live-channel.akamaized.net/l4/se/svt1/manifest.mpd?format=dash&defaultSubLang=1
 #EXTINF:-1 tvg-name="SVT 2" tvg-logo="https://i.imgur.com/iB3veGx.png" tvg-id="SVT2.se" tvg-chno="2" tvg-country="SE" group-title="Sweden",SVT 2 Ⓖ
@@ -4772,3 +5242,957 @@ https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/63c923944
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/6536608b4f123d000876b78b/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 #EXTINF:-1 tvg-name="Le vite degli altri – Pluto TV" tvg-logo="https://i.imgur.com/nngMFi5.png" group-title="VOD Italy",Le vite degli altri – Pluto TV
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/653660b4295b840008a70ba3/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:0 group-title="United Kingdom",BT Sport 3 HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7807
+#EXTINF:0 group-title="United Kingdom",BT Sport Extra 1
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7810
+#EXTINF:0 group-title="United Kingdom",BT Sport Extra 2
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7811
+#EXTINF:0 group-title="United Kingdom",BT Sport Extra 3
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7812
+#EXTINF:0 group-title="United Kingdom",BT Sport Extra 4
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7813
+#EXTINF:0 group-title="United Kingdom",4Music
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7768
+#EXTINF:0 group-title="United Kingdom",4seven
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7769
+#EXTINF:0 group-title="United Kingdom",5 STAR HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7770
+#EXTINF:0 group-title="United Kingdom",5 USA HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7771
+#EXTINF:0 group-title="United Kingdom",Aaj Tak
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7772
+#EXTINF:0 group-title="United Kingdom",ABP News
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7773
+#EXTINF:0 group-title="United Kingdom",ALIBI HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7774
+#EXTINF:0 group-title="United Kingdom",AMC
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7775
+#EXTINF:0 group-title="United Kingdom",Animal Planet HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7777
+#EXTINF:0 group-title="United Kingdom",At The Races
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7778
+#EXTINF:0 group-title="United Kingdom",B4U Movies
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7779
+#EXTINF:0 group-title="United Kingdom",B4U Music
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7780
+#EXTINF:0 group-title="United Kingdom",B4U PLUS
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7781
+#EXTINF:0 group-title="United Kingdom",baby tv
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7782
+#EXTINF:0 group-title="United Kingdom",BBC 1 HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7783
+#EXTINF:0 group-title="United Kingdom",BBC 2 HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7784
+#EXTINF:0 group-title="United Kingdom",BBC 3
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7785
+#EXTINF:0 group-title="United Kingdom",BBC 4
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7786
+#EXTINF:0 group-title="United Kingdom",BBC Alba
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7787
+#EXTINF:0 group-title="United Kingdom",BBC News HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7788
+#EXTINF:0 group-title="United Kingdom",BBC One Northern Ireland
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7789
+#EXTINF:0 group-title="United Kingdom",BBC One Scotland
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7790
+#EXTINF:0 group-title="United Kingdom",BBC Parliament
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7792
+#EXTINF:0 group-title="United Kingdom",BBC Scotland HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7793
+#EXTINF:0 group-title="United Kingdom",BBC Two Northern Ireland
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7794
+#EXTINF:0 group-title="United Kingdom",BBC Two Scotland
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7795
+#EXTINF:0 group-title="United Kingdom",BBC Two Wales
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7796
+#EXTINF:0 group-title="United Kingdom",BBC World News
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7797
+#EXTINF:0 group-title="United Kingdom",BET
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7798
+#EXTINF:0 group-title="United Kingdom",Blaze
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7800
+#EXTINF:0 group-title="United Kingdom",Bloomberg
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7801
+#EXTINF:0 group-title="United Kingdom",Boomerang
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7802
+#EXTINF:0 group-title="United Kingdom",BOX Hits
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7803
+#EXTINF:0 group-title="United Kingdom",Box Nation HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7804
+#EXTINF:0 group-title="United Kingdom",CITV HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7818
+#EXTINF:0 group-title="United Kingdom",Cartoon network
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7819
+#EXTINF:0 group-title="United Kingdom",Cartoonito
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7820
+#EXTINF:0 group-title="United Kingdom",CBBC HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7821
+#EXTINF:0 group-title="United Kingdom",BBC CBeebies HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7822
+#EXTINF:0 group-title="United Kingdom",CBS Action
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7823
+#EXTINF:0 group-title="United Kingdom",CBS Justice HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7824
+#EXTINF:0 group-title="United Kingdom",CBS Reality
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7825
+#EXTINF:0 group-title="United Kingdom",Challenge HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7826
+#EXTINF:0 group-title="United Kingdom",Channel 4 FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7827
+#EXTINF:0 group-title="United Kingdom",Channel 5 HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7828
+#EXTINF:0 group-title="United Kingdom",Chart Show Hits UK
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7829
+#EXTINF:0 group-title="United Kingdom",Chelsea TV HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7830
+#EXTINF:0 group-title="United Kingdom",Club MTV
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7831
+#EXTINF:0 group-title="United Kingdom",CNBC News
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7832
+#EXTINF:0 group-title="United Kingdom",CNN HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7833
+#EXTINF:0 group-title="United Kingdom",Colors
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7834
+#EXTINF:0 group-title="United Kingdom",Colors Europe
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7835
+#EXTINF:0 group-title="United Kingdom",Comedy Central Extra
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7836
+#EXTINF:0 group-title="United Kingdom",Comedy Central HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7837
+#EXTINF:0 group-title="United Kingdom",Crime & Investigation FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7838
+#EXTINF:0 group-title="United Kingdom",Dave HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7839
+#EXTINF:0 group-title="United Kingdom",DISCOVERY CHANNEL HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7840
+#EXTINF:0 group-title="United Kingdom",DISCOVERY HISTORY HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7841
+#EXTINF:0 group-title="United Kingdom",Discovery Science
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7842
+#EXTINF:0 group-title="United Kingdom",Discovery Shed
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7843
+#EXTINF:0 group-title="United Kingdom",Discovery Turbo
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7844
+#EXTINF:0 group-title="United Kingdom",DISNEY CHANNEL HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7845
+#EXTINF:0 group-title="United Kingdom",Disney XD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7846
+#EXTINF:0 group-title="United Kingdom",DMAX HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7847
+#EXTINF:0 group-title="United Kingdom",Drama
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7848
+#EXTINF:0 group-title="United Kingdom",E! Entertainment
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7849
+#EXTINF:0 group-title="United Kingdom",E4 HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7850
+#EXTINF:0 group-title="United Kingdom",Eden FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7852
+#EXTINF:0 group-title="United Kingdom",Eir Sport 1
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7853
+#EXTINF:0 group-title="United Kingdom",Eir Sport 2 HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7855
+#EXTINF:0 group-title="United Kingdom",Euro Sport 1 FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7856
+#EXTINF:0 group-title="United Kingdom",Euro Sport 2 HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7857
+#EXTINF:0 group-title="United Kingdom",Film 4 FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7858
+#EXTINF:0 group-title="United Kingdom",Fine Living Network
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7860
+#EXTINF:0 group-title="United Kingdom",Five
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7861
+#EXTINF:0 group-title="United Kingdom",Food Network
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7862
+#EXTINF:0 group-title="United Kingdom",Fox
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7863
+#EXTINF:0 group-title="United Kingdom",Fox News HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7864
+#EXTINF:0 group-title="United Kingdom",France 24
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7865
+#EXTINF:0 group-title="United Kingdom",Free Sports
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7866
+#EXTINF:0 group-title="United Kingdom",GOLD TV
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7867
+#EXTINF:0 group-title="United Kingdom",Good Food
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7868
+#EXTINF:0 group-title="United Kingdom",H2 HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7869
+#EXTINF:0 group-title="United Kingdom",History HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7871
+#EXTINF:0 group-title="United Kingdom",H&h
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7872
+#EXTINF:0 group-title="United Kingdom",Horror Channel
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7874
+#EXTINF:0 group-title="United Kingdom",Horse and Country
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7875
+#EXTINF:0 group-title="United Kingdom",Investigation Discovery
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7876
+#EXTINF:0 group-title="United Kingdom",ITV 1 HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7877
+#EXTINF:0 group-title="United Kingdom",Itv 2
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7878
+#EXTINF:0 group-title="United Kingdom",Itv 3
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7879
+#EXTINF:0 group-title="United Kingdom",ITV 4 HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7880
+#EXTINF:0 group-title="United Kingdom",ITV BE
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7881
+#EXTINF:0 group-title="United Kingdom",Kerrang TV
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7882
+#EXTINF:0 group-title="United Kingdom",LFC TV
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7883
+#EXTINF:0 group-title="United Kingdom",Life Time HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7884
+#EXTINF:0 group-title="United Kingdom",London Live
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7885
+#EXTINF:0 group-title="United Kingdom",Magic TV
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7886
+#EXTINF:0 group-title="United Kingdom",More 4 HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7888
+#EXTINF:0 group-title="United Kingdom",MOTORS TV
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7889
+#EXTINF:0 group-title="United Kingdom",Movies4Men
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7890
+#EXTINF:0 group-title="United Kingdom",MTV HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7891
+#EXTINF:0 group-title="United Kingdom",MTV Base
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7892
+#EXTINF:0 group-title="United Kingdom",MTV Classic
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7893
+#EXTINF:0 group-title="United Kingdom",MTV Dance
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7894
+#EXTINF:0 group-title="United Kingdom",MTV HITS HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7896
+#EXTINF:0 group-title="United Kingdom",MTV Music
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7897
+#EXTINF:0 group-title="United Kingdom",MTV OMG
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7898
+#EXTINF:0 group-title="United Kingdom",MTV Rocks
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7899
+#EXTINF:0 group-title="United Kingdom",MUTV HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7901
+#EXTINF:0 group-title="United Kingdom",Nat Geo
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7902
+#EXTINF:0 group-title="United Kingdom",NAT GEO WILD HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7903
+#EXTINF:0 group-title="United Kingdom",Nick Jr Too
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7904
+#EXTINF:0 group-title="United Kingdom",Nick Junior
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7905
+#EXTINF:0 group-title="United Kingdom",NICKTOONS
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7906
+#EXTINF:0 group-title="United Kingdom",NICKELODEON HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7907
+#EXTINF:0 group-title="United Kingdom",PBS America
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7911
+#EXTINF:0 group-title="United Kingdom",Pick TV
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7912
+#EXTINF:0 group-title="United Kingdom",POP TV
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7913
+#EXTINF:0 group-title="United Kingdom",Quest
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7914
+#EXTINF:0 group-title="United Kingdom",Quest Red
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7915
+#EXTINF:0 group-title="United Kingdom",Racing HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7916
+#EXTINF:0 group-title="United Kingdom",Real Lives
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7917
+#EXTINF:0 group-title="United Kingdom",Really
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7918
+#EXTINF:0 group-title="United Kingdom",Rishtey
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7919
+#EXTINF:0 group-title="United Kingdom",ROK TV
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7920
+#EXTINF:0 group-title="United Kingdom",RT Documentary HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7921
+#EXTINF:0 group-title="United Kingdom",RTE 1 HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7922
+#EXTINF:0 group-title="United Kingdom",RTE 2 HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7923
+#EXTINF:0 group-title="United Kingdom",RTE News Now
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7924
+#EXTINF:0 group-title="United Kingdom",Rte One
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7925
+#EXTINF:0 group-title="United Kingdom",Rte two
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7926
+#EXTINF:0 group-title="United Kingdom",RTEjr
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7927
+#EXTINF:0 group-title="United Kingdom",S4C
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7928
+#EXTINF:0 group-title="United Kingdom",Sab TV
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7929
+#EXTINF:0 group-title="United Kingdom",Sky Arts FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7932
+#EXTINF:0 group-title="United Kingdom",SKY LIVING HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7934
+#EXTINF:0 group-title="United Kingdom",SKY CINEMA ACTION & ADVENTURE HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7935
+#EXTINF:0 group-title="United Kingdom",Sky Cinema Comedy FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7936
+#EXTINF:0 group-title="United Kingdom",Sky Cinema Drama HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7937
+#EXTINF:0 group-title="United Kingdom",Sky Cinema Family FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7938
+#EXTINF:0 group-title="United Kingdom",Sky Cinema Modern-Geant HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7939
+#EXTINF:0 group-title="United Kingdom",Sky Cinema Premiere FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7940
+#EXTINF:0 group-title="United Kingdom",Sky Cinema Sci-Fi FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7941
+#EXTINF:0 group-title="United Kingdom",Sky Cinema Select FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7942
+#EXTINF:0 group-title="United Kingdom",Sky Cinema Showcase HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7943
+#EXTINF:0 group-title="United Kingdom",Sky Cinema Thriller FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7944
+#EXTINF:0 group-title="United Kingdom",Sky One FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7946
+#EXTINF:0 group-title="United Kingdom",Sky Sport Action HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7947
+#EXTINF:0 group-title="United Kingdom",Sky Sport Cricket HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7951
+#EXTINF:0 group-title="United Kingdom",Sky Sport Golf FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7955
+#EXTINF:0 group-title="United Kingdom",Sky Sport Main Events HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7958
+#EXTINF:0 group-title="United Kingdom",Sky Sport PL
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7960
+#EXTINF:0 group-title="United Kingdom",Sky Sport Premier League HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7961
+#EXTINF:0 group-title="United Kingdom",SKY TWO HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7964
+#EXTINF:0 group-title="United Kingdom",Sky Witness HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7965
+#EXTINF:0 group-title="United Kingdom",Sony Channel
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7966
+#EXTINF:0 group-title="United Kingdom",Sony Entertainment (SET)
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7967
+#EXTINF:0 group-title="United Kingdom",spike
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7968
+#EXTINF:0 group-title="United Kingdom",Star Bharat
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7969
+#EXTINF:0 group-title="United Kingdom",Star Jalsha
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7971
+#EXTINF:0 group-title="United Kingdom",Star Plus
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7972
+#EXTINF:0 group-title="United Kingdom",Starz TV
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7973
+#EXTINF:0 group-title="United Kingdom",STV HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7974
+#EXTINF:0 group-title="United Kingdom",SyFy FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7975
+#EXTINF:0 group-title="United Kingdom",POP +1
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7976
+#EXTINF:0 group-title="United Kingdom",TCM HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7977
+#EXTINF:0 group-title="United Kingdom",TG4
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7978
+#EXTINF:0 group-title="United Kingdom",Tiny Pop HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7980
+#EXTINF:0 group-title="United Kingdom",TLC HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7981
+#EXTINF:0 group-title="United Kingdom",Travel Channel
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7983
+#EXTINF:0 group-title="United Kingdom",True Entertainment
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7984
+#EXTINF:0 group-title="United Kingdom",True Movies 1
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7985
+#EXTINF:0 group-title="United Kingdom",TV 3 HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7987
+#EXTINF:0 group-title="United Kingdom",TV5
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7988
+#EXTINF:0 group-title="United Kingdom",UFC fight night Pass HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7989
+#EXTINF:0 group-title="United Kingdom",UFC Fight PASS
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7990
+#EXTINF:0 group-title="United Kingdom",Universal Channel HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7991
+#EXTINF:0 group-title="United Kingdom",UTV Ireland
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7992
+#EXTINF:0 group-title="United Kingdom",VH1 Classic
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7993
+#EXTINF:0 group-title="United Kingdom",Viceland HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7994
+#EXTINF:0 group-title="United Kingdom",Watch
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7997
+#EXTINF:0 group-title="United Kingdom",Yesterday HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7998
+#EXTINF:0 group-title="United Kingdom",Zee Cinema
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/7999
+#EXTINF:0 group-title="United Kingdom",CBS Drama
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/17346
+#EXTINF:0 group-title="United Kingdom",ABC NEWS
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/17347
+#EXTINF:0 group-title="United Kingdom",euronews HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/17348
+#EXTINF:0 group-title="United Kingdom",MSNBC
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/17349
+#EXTINF:0 group-title="United Kingdom",Al Jazeera HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/17350
+#EXTINF:0 group-title="United Kingdom",RUSSiA TODAY NEWS
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/17351
+#EXTINF:0 group-title="United Kingdom",RT NEWS
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/17352
+#EXTINF:0 group-title="United Kingdom",KISS
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/17357
+#EXTINF:0 group-title="United Kingdom",VH1
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/17359
+#EXTINF:0 group-title="United Kingdom",MTV LIVE HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/17361
+#EXTINF:0 group-title="United Kingdom",RTE JUNIOR
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/17364
+#EXTINF:0 group-title="United Kingdom",POP MAX
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/17367
+#EXTINF:0 group-title="United Kingdom",BBC EARTH HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/17370
+#EXTINF:0 group-title="United Kingdom",Sky Cinema Disney FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/17373
+#EXTINF:0 group-title="United Kingdom",Sky Cinema Great FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/17375
+#EXTINF:0 group-title="United Kingdom",SKY CINEMA SCI-FI & HORROR FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/17377
+#EXTINF:0 group-title="United Kingdom",SKY SPORTS MAIN EVENT FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/17391
+#EXTINF:0 group-title="United Kingdom",SKY SPORTS FOOTBALL FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/17398
+#EXTINF:0 group-title="United Kingdom",SKY SPORTS PREMIER LEAGUE FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/17400
+#EXTINF:0 group-title="United Kingdom",SKY SPORTS ARENA FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/17402
+#EXTINF:0 group-title="United Kingdom",SKY SPORTS F1 FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/17405
+#EXTINF:0 group-title="United Kingdom",LIVERPOOL FC HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/17406
+#EXTINF:0 group-title="United Kingdom",PREMIERE SPORT HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/17407
+#EXTINF:0 group-title="United Kingdom",Celtic TV
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/17419
+#EXTINF:0 group-title="United Kingdom",BBC One
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/23407
+#EXTINF:0 group-title="United Kingdom",BBC Two
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/23408
+#EXTINF:0 group-title="United Kingdom",BBC Three HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/23409
+#EXTINF:0 group-title="United Kingdom",5Spike
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/23418
+#EXTINF:0 group-title="United Kingdom",5Select
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/23419
+#EXTINF:0 group-title="United Kingdom",Sony Movie Channel
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/23434
+#EXTINF:0 group-title="United Kingdom",Sony Crime
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/23435
+#EXTINF:0 group-title="United Kingdom",Sony Movies Action
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/23436
+#EXTINF:0 group-title="United Kingdom",Paramount Network
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/23437
+#EXTINF:0 group-title="United Kingdom",DISNEY JUNIOR HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/23442
+#EXTINF:0 group-title="United Kingdom",The Box
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/23449
+#EXTINF:0 group-title="United Kingdom",Discovery Home & Health
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/23451
+#EXTINF:0 group-title="United Kingdom",BBC One West
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/23630
+#EXTINF:0 group-title="United Kingdom",BT Sport Extra 5
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/23631
+#EXTINF:0 group-title="United Kingdom",FRANCE 24 ENGLISH
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/23633
+#EXTINF:0 group-title="United Kingdom",True Movies 2
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/23635
+#EXTINF:0 group-title="United Kingdom",SONY MOVIES CHRISTMAS
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/23686
+#EXTINF:0 group-title="United Kingdom",SKY SPORTS MIX HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/23696
+#EXTINF:0 group-title="United Kingdom",PREMIER SPORT 2
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/41490
+#EXTINF:0 group-title="United Kingdom",BBC Entertainment
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/46190
+#EXTINF:0 group-title="United Kingdom",BBC First
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/46191
+#EXTINF:0 group-title="United Kingdom",CAPITAL TV
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/46215
+#EXTINF:0 group-title="United Kingdom",FIGHT Box HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/46247
+#EXTINF:0 group-title="United Kingdom",iConcerts HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/46261
+#EXTINF:0 group-title="United Kingdom",itv Encore
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/46264
+#EXTINF:0 group-title="United Kingdom",Tom & Jerry HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/46266
+#EXTINF:0 group-title="United Kingdom",Love Nature FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/46271
+#EXTINF:0 group-title="United Kingdom",MTV 90s
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/46274
+#EXTINF:0 group-title="United Kingdom",NAT GEO People
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/46277
+#EXTINF:0 group-title="United Kingdom",News Max
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/46280
+#EXTINF:0 group-title="United Kingdom",QVC
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/46291
+#EXTINF:0 group-title="United Kingdom",QVC Beauty
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/46292
+#EXTINF:0 group-title="United Kingdom",QVC Extra
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/46293
+#EXTINF:0 group-title="United Kingdom",QVC Style
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/46294
+#EXTINF:0 group-title="United Kingdom",Rap Music HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/46295
+#EXTINF:0 group-title="United Kingdom",red bull HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/46296
+#EXTINF:0 group-title="United Kingdom",Sky Cinema MODERN GREATS HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/46314
+#EXTINF:0 group-title="United Kingdom",Sky Cinema Superhero HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/46318
+#EXTINF:0 group-title="United Kingdom",Sky Cinema Witness HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/46319
+#EXTINF:0 group-title="United Kingdom",Sky Cinema Cinemaeats HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/46320
+#EXTINF:0 group-title="United Kingdom",Sky News FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/46329
+#EXTINF:0 group-title="United Kingdom",Sky Sports Racing HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/46346
+#EXTINF:0 group-title="United Kingdom",Tru TV HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/46360
+#EXTINF:0 group-title="United Kingdom",TV One HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/46363
+#EXTINF:0 group-title="United Kingdom",Virgin Media One
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/46366
+#EXTINF:0 group-title="United Kingdom",Virgin Media Three
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/46367
+#EXTINF:0 group-title="United Kingdom",Virgin Media Two
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/46368
+#EXTINF:0 group-title="United Kingdom",Virgin Two
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/46371
+#EXTINF:0 group-title="United Kingdom",Sky 1 HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/53973
+#EXTINF:0 group-title="United Kingdom",SKY SPORT News HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/64224
+#EXTINF:0 group-title="United Kingdom",ITV Box Office PPV
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/75828
+#EXTINF:0 group-title="United Kingdom",BT Sport ESPN FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/75371
+#EXTINF:0 group-title="United Kingdom",BT Sport 1 FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/83104
+#EXTINF:0 group-title="United Kingdom",BT Sport 2 FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/83105
+#EXTINF:0 group-title="United Kingdom",CBeebies
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/170389
+#EXTINF:0 group-title="United Kingdom",Crime Scene Investigation HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/142123X
+#EXTINF:0 group-title="United Kingdom",ELEVEN SPORTS HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/138145
+#EXTINF:0 group-title="United Kingdom",Movies 24
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/138133
+#EXTINF:0 group-title="United Kingdom",MTV Club
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/138041
+#EXTINF:0 group-title="United Kingdom",NHK World TV
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/138140
+#EXTINF:0 group-title="United Kingdom",Rangers FC TV (Live Event}
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/138039
+#EXTINF:0 group-title="United Kingdom",Sky Atlantic FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/138031
+#EXTINF:0 group-title="United Kingdom",Sky Cinema Action FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/83086
+#EXTINF:0 group-title="United Kingdom",Sky Cinema Crime FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/138124
+#EXTINF:0 group-title="United Kingdom",Sky Cinema Drama & Romance FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/83085
+#EXTINF:0 group-title="United Kingdom",Sky Cinema Hits FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/138032
+#EXTINF:0 group-title="United Kingdom",Sky Sports Action FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/83100
+#EXTINF:0 group-title="United Kingdom",SKY SPORTS GOLF HD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/138047
+#EXTINF:0 group-title="United Kingdom",Sony Movies +1 FHD
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/83095
+#EXTINF:0 group-title="United Kingdom",VH1 Classis
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/170296
+#EXTINF:0 group-title="United Kingdom",Zing
+http://driptvs.com:8080/iptv4best.com/iptv4best.com123X/83667
+#EXTINF:-1 tvg-id="live.93c2ae21.ch0.dragon" tvg-name="myTeamTV Sport 2 (Mobil)" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",myTeamTV Sport 2 (Mobil)
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/394476.ts
+#EXTINF:-1 tvg-id="live.93c2ae21.ch1.dragon" tvg-name="myTeamTV Sport 2 FHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",myTeamTV Sport 2 FHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/394777.ts
+#EXTINF:-1 tvg-id="live.0b5a98f4.ch0.dragon" tvg-name="USA- ESPN" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",USA- ESPN
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/360822.ts
+#EXTINF:-1 tvg-id="live.0b5a98f4.ch1.dragon" tvg-name="NL: ESPN 1 FHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",NL: ESPN 1 FHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/374348.ts
+#EXTINF:-1 tvg-id="live.cbdb8372.ch0.dragon" tvg-name="US: UNIMáS" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",US: UNIMáS
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/375590.ts
+#EXTINF:-1 tvg-id="live.cbdb8372.ch1.dragon" tvg-name="USA- UNIMAS" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",USA- UNIMAS
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/359964.ts
+#EXTINF:-1 tvg-id="live.cbdb8372.ch2.dragon" tvg-name="Sky Sport Austria 3 FHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",Sky Sport Austria 3 FHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/394756.ts
+#EXTINF:-1 tvg-id="live.cbdb8372.ch6.dragon" tvg-name="Sky Sport Austria 3 HDraw²" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",Sky Sport Austria 3 HDraw²
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/394735.ts
+#EXTINF:-1 tvg-id="live.cbdb8372.ch7.dragon" tvg-name="RSI La 2" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",RSI La 2
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/384454.ts
+#EXTINF:-1 tvg-id="live.cbdb8372.ch8.dragon" tvg-name="US: LA 2" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",US: LA 2
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/375925.ts
+#EXTINF:-1 tvg-id="live.cbdb8372.ch9.dragon" tvg-name="SRF zwei HD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",SRF zwei HD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/364698.ts
+#EXTINF:-1 tvg-id="live.cbdb8372.ch10.dragon" tvg-name="CANAL+ LIVE 17" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",CANAL+ LIVE 17
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/446504.ts
+#EXTINF:-1 tvg-id="live.cbdb8372.ch11.dragon" tvg-name="FR: CANAL+" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",FR: CANAL+
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/446416.ts
+#EXTINF:-1 tvg-id="live.cbdb8372.ch12.dragon" tvg-name="NL: ZIGGO SPORT GOLF FHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",NL: ZIGGO SPORT GOLF FHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/374340.ts
+#EXTINF:-1 tvg-id="live.cbdb8372.ch14.dragon" tvg-name="Blue Sport 3 Live UHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",21:00 | Blue Sport 3 Live UHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/394441.ts
+#EXTINF:-1 tvg-id="live.cbdb8372.ch15.dragon" tvg-name="CANAL+ LIVE 14" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",CANAL+ LIVE 14
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/446507.ts
+#EXTINF:-1 tvg-id="live.cbdb8372.ch16.dragon" tvg-name="CANAL+ LIVE 15" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",CANAL+ LIVE 15
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/446506.ts
+#EXTINF:-1 tvg-id="live.cbdb8372.ch17.dragon" tvg-name="CANAL+ LIVE 16" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",CANAL+ LIVE 16
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/446505.ts
+#EXTINF:-1 tvg-id="live.cbdb8372.ch18.dragon" tvg-name="CANAL+ LIVE 4" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",CANAL+ LIVE 4
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/446499.ts
+#EXTINF:-1 tvg-id="live.cbdb8372.ch19.dragon" tvg-name="CANAL+ LIVE 5" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",CANAL+ LIVE 5
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/446498.ts
+#EXTINF:-1 tvg-id="live.cbdb8372.ch20.dragon" tvg-name="CANAL+ LIVE 6" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",CANAL+ LIVE 6
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/446497.ts
+#EXTINF:-1 tvg-id="live.cbdb8372.ch21.dragon" tvg-name="CANAL+ LIVE 7" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",CANAL+ LIVE 7
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/446496.ts
+#EXTINF:-1 tvg-id="live.cbdb8372.ch22.dragon" tvg-name="Blue Sport 4 FHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",Blue Sport 4 FHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/375156.ts
+#EXTINF:-1 tvg-id="live.0cc2b651.ch0.dragon" tvg-name="US: ESPN Deportes" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",US: ESPN Deportes
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/376059.ts
+#EXTINF:-1 tvg-id="live.8a7d07f2.ch0.dragon" tvg-name="Sky Sport Austria 5 FHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",Sky Sport Austria 5 FHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/394762.ts
+#EXTINF:-1 tvg-id="live.8a7d07f2.ch4.dragon" tvg-name="Sky Sport Austria 5 HDraw²" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",Sky Sport Austria 5 HDraw²
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/394741.ts
+#EXTINF:-1 tvg-id="live.8a7d07f2.ch5.dragon" tvg-name="USA- CBS SPORTS NETWORK" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",USA- CBS SPORTS NETWORK
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/360685.ts
+#EXTINF:-1 tvg-id="live.8a7d07f2.ch6.dragon" tvg-name="UK: TNT Sports 3 HD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",UK: TNT Sports 3 HD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/396284.ts
+#EXTINF:-1 tvg-id="live.8a7d07f2.ch9.dragon" tvg-name="USA: CBSN SPORTS NETWORK" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",USA: CBSN SPORTS NETWORK
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/360592.ts
+#EXTINF:-1 tvg-id="live.8a7d07f2.ch10.dragon" tvg-name="Blue Sport 3 FHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",Blue Sport 3 FHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/375155.ts
+#EXTINF:-1 tvg-id="live.8a7d07f2.ch11.dragon" tvg-name="ARENA SPORT 7 HR HD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",21:00 | ARENA SPORT 7 HR HD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/355577.ts
+#EXTINF:-1 tvg-id="live.8a7d07f2.ch12.dragon" tvg-name="DAZN 4 HD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",21:00 | DAZN 4 HD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/341327.ts
+#EXTINF:-1 tvg-id="live.8a7d07f2.ch13.dragon" tvg-name="PL: Canal+ Extra 5 FHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",PL: Canal+ Extra 5 FHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/462882.ts
+#EXTINF:-1 tvg-id="live.8a7d07f2.ch15.dragon" tvg-name="ARENA PREMIUM 3 HD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",21:00 | ARENA PREMIUM 3 HD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/355560.ts
+#EXTINF:-1 tvg-id="live.8a7d07f2.ch16.dragon" tvg-name="NL: ZIGGO SPORT TENNIS FHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",NL: ZIGGO SPORT TENNIS FHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/374342.ts
+#EXTINF:-1 tvg-id="live.8a7d07f2.ch18.dragon" tvg-name="IT: TV8 HD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",IT: TV8 HD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/463635.ts
+#EXTINF:-1 tvg-id="live.269e8fe7.ch0.dragon" tvg-name="Blue Sport D1 HD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",Blue Sport D1 HD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/78822.ts
+#EXTINF:-1 tvg-id="live.269e8fe7.ch1.dragon" tvg-name="Blue Sport 4 Live UHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",21:00 | Blue Sport 4 Live UHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/394442.ts
+#EXTINF:-1 tvg-id="live.269e8fe7.ch3.dragon" tvg-name="DK: TV3 MAX HD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",DK: TV3 MAX HD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/441905.ts
+#EXTINF:-1 tvg-id="live.269e8fe7.ch4.dragon" tvg-name="Blue Sport 5 FHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",Blue Sport 5 FHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/375158.ts
+#EXTINF:-1 tvg-id="live.269e8fe7.ch5.dragon" tvg-name="Sky Sport Austria 6 FHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",Sky Sport Austria 6 FHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/394765.ts
+#EXTINF:-1 tvg-id="live.269e8fe7.ch9.dragon" tvg-name="Sky Sport Austria 6 HDraw²" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",Sky Sport Austria 6 HDraw²
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/394743.ts
+#EXTINF:-1 tvg-id="live.269e8fe7.ch10.dragon" tvg-name="ARENA SPORT 1 BiH HD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",21:00 | ARENA SPORT 1 BiH HD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/355563.ts
+#EXTINF:-1 tvg-id="live.269e8fe7.ch11.dragon" tvg-name="PL: Canal+ Extra 6 FHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",PL: Canal+ Extra 6 FHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/462884.ts
+#EXTINF:-1 tvg-id="live.269e8fe7.ch13.dragon" tvg-name="ARENA PREMIUM 2 HD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",21:00 | ARENA PREMIUM 2 HD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/355559.ts
+#EXTINF:-1 tvg-id="live.269e8fe7.ch14.dragon" tvg-name="Prima Sport 5 FHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",Prima Sport 5 FHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/352632.ts
+#EXTINF:-1 tvg-id="live.269e8fe7.ch18.dragon" tvg-name="TVI FICCAO HD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",TVI FICCAO HD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/341209.ts
+#EXTINF:-1 tvg-id="live.058d5728.ch0.dragon" tvg-name="Sky Sport Austria 2 FHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",Sky Sport Austria 2 FHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/394753.ts
+#EXTINF:-1 tvg-id="live.058d5728.ch4.dragon" tvg-name="Sky Sport Austria 2 HDraw²" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",Sky Sport Austria 2 HDraw²
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/394732.ts
+#EXTINF:-1 tvg-id="live.058d5728.ch5.dragon" tvg-name="DAZN 1 (Mobil)" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",DAZN 1 (Mobil)
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/394457.ts
+#EXTINF:-1 tvg-id="live.058d5728.ch6.dragon" tvg-name="DAZN 1 FHD (HEVC)" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",DAZN 1 FHD (HEVC)
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/394918.ts
+#EXTINF:-1 tvg-id="live.058d5728.ch7.dragon" tvg-name="DAZN 1 FHD Low (HEVC)" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",DAZN 1 FHD Low (HEVC)
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/394919.ts
+#EXTINF:-1 tvg-id="live.058d5728.ch8.dragon" tvg-name="DAZN 1 FHD+" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",DAZN 1 FHD+
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/394917.ts
+#EXTINF:-1 tvg-id="live.058d5728.ch10.dragon" tvg-name="DAZN 1 HD (Web)" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",DAZN 1 HD (Web)
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/394921.ts
+#EXTINF:-1 tvg-id="live.058d5728.ch12.dragon" tvg-name="DAZN 1 HDraw Cable (UM)" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",DAZN 1 HDraw Cable (UM)
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/394916.ts
+#EXTINF:-1 tvg-id="live.058d5728.ch13.dragon" tvg-name="DAZN 1 HDraw Cable (VF)" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",DAZN 1 HDraw Cable (VF)
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/394915.ts
+#EXTINF:-1 tvg-id="live.058d5728.ch14.dragon" tvg-name="DAZN 1 HDraw²" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",DAZN 1 HDraw²
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/394914.ts
+#EXTINF:-1 tvg-id="live.058d5728.ch16.dragon" tvg-name="Blue Sport 8 FHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",Blue Sport 8 FHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/375161.ts
+#EXTINF:-1 tvg-id="live.b372f1e2.ch0.dragon" tvg-name="Sky Sport Austria 4 FHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",Sky Sport Austria 4 FHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/394759.ts
+#EXTINF:-1 tvg-id="live.b372f1e2.ch4.dragon" tvg-name="Sky Sport Austria 4 HDraw²" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",Sky Sport Austria 4 HDraw²
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/394738.ts
+#EXTINF:-1 tvg-id="live.b372f1e2.ch5.dragon" tvg-name="DAZN 3 HD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",21:00 | DAZN 3 HD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/341326.ts
+#EXTINF:-1 tvg-id="live.b372f1e2.ch7.dragon" tvg-name="DK: TV3 SPORT HD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",DK: TV3 SPORT HD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/441901.ts
+#EXTINF:-1 tvg-id="live.b372f1e2.ch8.dragon" tvg-name="LT: TV3 SPORT FHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",LT: TV3 SPORT FHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/418882.ts
+#EXTINF:-1 tvg-id="live.b372f1e2.ch9.dragon" tvg-name="LT: SPORT 1 FHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",LT: SPORT 1 FHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/418917.ts
+#EXTINF:-1 tvg-id="live.b372f1e2.ch11.dragon" tvg-name="NO: TV 2 Sport 1 HD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",NO: TV 2 Sport 1 HD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/441183.ts
+#EXTINF:-1 tvg-id="live.b372f1e2.ch12.dragon" tvg-name="Prima Sport 3 FHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",Prima Sport 3 FHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/352471.ts
+#EXTINF:-1 tvg-id="live.b372f1e2.ch14.dragon" tvg-name="BR: TNT SPORTS 02 HD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",21:00 | BR: TNT SPORTS 02 HD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/397873.ts
+#EXTINF:-1 tvg-id="live.b372f1e2.ch15.dragon" tvg-name="UK: TNT Sports 2 HD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",UK: TNT Sports 2 HD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/396283.ts
+#EXTINF:-1 tvg-id="live.b372f1e2.ch16.dragon" tvg-name="Blue Sport 6 FHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",Blue Sport 6 FHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/375159.ts
+#EXTINF:-1 tvg-id="live.b372f1e2.ch18.dragon" tvg-name="DIGI Sport 3 HD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",DIGI Sport 3 HD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/352458.ts
+#EXTINF:-1 tvg-id="live.b372f1e2.ch19.dragon" tvg-name="VIP SPORT: DIGI SPORT 3 (RO)" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",21:00 | VIP SPORT: DIGI SPORT 3 (RO)
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/237742.ts
+#EXTINF:-1 tvg-id="live.b372f1e2.ch20.dragon" tvg-name="PL: Canal+ Extra 2 FHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",PL: Canal+ Extra 2 FHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/462876.ts
+#EXTINF:-1 tvg-id="live.b372f1e2.ch22.dragon" tvg-name="NL: ZIGGO SPORT DOCU FHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",NL: ZIGGO SPORT DOCU FHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/374344.ts
+#EXTINF:-1 tvg-id="live.b372f1e2.ch24.dragon" tvg-name="CANAL+ LIVE 13" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",CANAL+ LIVE 13
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/446508.ts
+#EXTINF:-1 tvg-id="live.b372f1e2.ch25.dragon" tvg-name="CANAL+ LIVE 3" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",CANAL+ LIVE 3
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/446500.ts
+#EXTINF:-1 tvg-id="live.3ab6afcc.ch0.dragon" tvg-name="SPORT TV 1 HD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",21:00 | SPORT TV 1 HD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/341317.ts
+#EXTINF:-1 tvg-id="live.3ab6afcc.ch1.dragon" tvg-name="VIP SPORT: SPORT TV 1 (PT)" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",21:00 | VIP SPORT: SPORT TV 1 (PT)
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/237681.ts
+#EXTINF:-1 tvg-id="live.3ab6afcc.ch2.dragon" tvg-name="FR: beIN SPORTS MAX 4" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",FR: beIN SPORTS MAX 4
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/446520.ts
+#EXTINF:-1 tvg-id="live.3ab6afcc.ch3.dragon" tvg-name="Dstv: SUPERSPORT Premier League" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",21:00 | Dstv: SUPERSPORT Premier League
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/168985.ts
+#EXTINF:-1 tvg-id="live.3ab6afcc.ch4.dragon" tvg-name="Sky Sport Premier League (Mobil)" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",Sky Sport Premier League (Mobil)
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/394462.ts
+#EXTINF:-1 tvg-id="live.3ab6afcc.ch5.dragon" tvg-name="Sky Sport Premier League FHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",Sky Sport Premier League FHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/394684.ts
+#EXTINF:-1 tvg-id="live.3ab6afcc.ch9.dragon" tvg-name="Sky Sport Premier League HDraw²" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",Sky Sport Premier League HDraw²
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/394631.ts
+#EXTINF:-1 tvg-id="live.3ab6afcc.ch10.dragon" tvg-name="Sky Sport Top Event (Mobil)" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",Sky Sport Top Event (Mobil)
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/394460.ts
+#EXTINF:-1 tvg-id="live.3ab6afcc.ch11.dragon" tvg-name="Sky Sport Top Event FHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",Sky Sport Top Event FHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/394681.ts
+#EXTINF:-1 tvg-id="live.3ab6afcc.ch15.dragon" tvg-name="Sky Sport Top Event HDraw²" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",Sky Sport Top Event HDraw²
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/394627.ts
+#EXTINF:-1 tvg-id="live.3ab6afcc.ch16.dragon" tvg-name="Sky Sport Top Event HDʀᴀᴡ Cable" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",Sky Sport Top Event HDʀᴀᴡ Cable
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/394628.ts
+#EXTINF:-1 tvg-id="live.3ab6afcc.ch17.dragon" tvg-name="HEVC FHD Sky Sports Football" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",HEVC FHD Sky Sports Football
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/361978.ts
+#EXTINF:-1 tvg-id="live.3ab6afcc.ch19.dragon" tvg-name="UK: SKY SPORTS FOOTBALL FHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",UK: SKY SPORTS FOOTBALL FHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/426259.ts
+#EXTINF:-1 tvg-id="live.3ab6afcc.ch22.dragon" tvg-name="UKFHD | Sky Sports Football 50 FPS" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",UKFHD | Sky Sports Football 50 FPS
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/361977.ts
+#EXTINF:-1 tvg-id="live.3ab6afcc.ch23.dragon" tvg-name="UKHD Sky Sports Football HD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",UKHD Sky Sports Football HD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/361980.ts
+#EXTINF:-1 tvg-id="live.3ab6afcc.ch24.dragon" tvg-name="VIP SPORT: SKY SPORTS FOOTBALL (UK)" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",21:00 | VIP SPORT: SKY SPORTS FOOTBALL (UK)
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/237670.ts
+#EXTINF:-1 tvg-id="live.3ab6afcc.ch25.dragon" tvg-name="TR: TV 8.5 FHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",TR: TV 8.5 FHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/386190.ts
+#EXTINF:-1 tvg-id="live.3ab6afcc.ch29.dragon" tvg-name="TR: TV 8.5 HDraw²" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",TR: TV 8.5 HDraw²
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/386150.ts
+#EXTINF:-1 tvg-id="live.3ab6afcc.ch30.dragon" tvg-name="HU: Match4 HD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",21:00 | HU: Match4 HD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/442149.ts
+#EXTINF:-1 tvg-id="live.3ab6afcc.ch31.dragon" tvg-name="NO: V sport 1 HD (N)" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",NO: V sport 1 HD (N)
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/441167.ts
+#EXTINF:-1 tvg-id="live.770065e1.ch0.dragon" tvg-name="IT: Sky Calcio 251 FHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",IT: Sky Calcio 251 FHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/348900.ts
+#EXTINF:-1 tvg-id="live.770065e1.ch2.dragon" tvg-name="IT: Sky Calcio 252 FHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",IT: Sky Calcio 252 FHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/348903.ts
+#EXTINF:-1 tvg-id="live.770065e1.ch4.dragon" tvg-name="IT: Sky Calcio 253 FHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",IT: Sky Calcio 253 FHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/348906.ts
+#EXTINF:-1 tvg-id="live.770065e1.ch6.dragon" tvg-name="IT: Sky Calcio 254 FHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",IT: Sky Calcio 254 FHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/348909.ts
+#EXTINF:-1 tvg-id="live.770065e1.ch8.dragon" tvg-name="IT: Sky Calcio 255 FHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",IT: Sky Calcio 255 FHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/348912.ts
+#EXTINF:-1 tvg-id="live.770065e1.ch10.dragon" tvg-name="IT: Sky Calcio 256 FHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",IT: Sky Calcio 256 FHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/348915.ts
+#EXTINF:-1 tvg-id="live.770065e1.ch12.dragon" tvg-name="IT: Sky Calcio 257 FHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",IT: Sky Calcio 257 FHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/348918.ts
+#EXTINF:-1 tvg-id="live.770065e1.ch14.dragon" tvg-name="IT: Sky Calcio 258 FHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",IT: Sky Calcio 258 FHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/348921.ts
+#EXTINF:-1 tvg-id="live.770065e1.ch16.dragon" tvg-name="IT: Sky Calcio 259 FHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",IT: Sky Calcio 259 FHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/348923.ts
+#EXTINF:-1 tvg-id="live.770065e1.ch18.dragon" tvg-name="Blue Sport 7 FHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",Blue Sport 7 FHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/375160.ts
+#EXTINF:-1 tvg-id="live.770065e1.ch20.dragon" tvg-name="DIGI Sport 4 HD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",DIGI Sport 4 HD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/352460.ts
+#EXTINF:-1 tvg-id="live.770065e1.ch21.dragon" tvg-name="VIP SPORT: DIGI SPORT 4 (RO)" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",21:00 | VIP SPORT: DIGI SPORT 4 (RO)
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/237743.ts
+#EXTINF:-1 tvg-id="live.770065e1.ch22.dragon" tvg-name="ARENA SPORT 9 HR HD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",21:00 | ARENA SPORT 9 HR HD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/355579.ts
+#EXTINF:-1 tvg-id="live.770065e1.ch23.dragon" tvg-name="IT: Sky Sport Uno FHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",IT: Sky Sport Uno FHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/349108.ts
+#EXTINF:-1 tvg-id="live.770065e1.ch25.dragon" tvg-name="Prima Sport 4 FHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",Prima Sport 4 FHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/352472.ts
+#EXTINF:-1 tvg-id="live.abc0e29f.ch0.dragon" tvg-name="FR: L'EQUIPE" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",FR: L'EQUIPE
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/446363.ts
+#EXTINF:-1 tvg-id="live.abc0e29f.ch1.dragon" tvg-name="TR: TRT 3-SPOR HDraw" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",TR: TRT 3-SPOR HDraw
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/388838.ts
+#EXTINF:-1 tvg-id="live.abc0e29f.ch2.dragon" tvg-name="TR: TRT 3-SPOR HDraw²" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",TR: TRT 3-SPOR HDraw²
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/388839.ts
+#EXTINF:-1 tvg-id="live.abc0e29f.ch3.dragon" tvg-name="TR: TRT SPOR FHD+" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",TR: TRT SPOR FHD+
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/388810.ts
+#EXTINF:-1 tvg-id="live.f0ec9944.ch0.dragon" tvg-name="Blue Sport D2 HD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",Blue Sport D2 HD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/78823.ts
+#EXTINF:-1 tvg-id="live.f0ec9944.ch1.dragon" tvg-name="Blue Sport 1 Live UHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",21:00 | Blue Sport 1 Live UHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/394439.ts
+#EXTINF:-1 tvg-id="live.f0ec9944.ch2.dragon" tvg-name="Blue Sport 2 Live UHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",21:00 | Blue Sport 2 Live UHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/394440.ts
+#EXTINF:-1 tvg-id="live.f0ec9944.ch3.dragon" tvg-name="DK: TV3+ FHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",DK: TV3+ FHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/441909.ts
+#EXTINF:-1 tvg-id="live.f0ec9944.ch7.dragon" tvg-name="CANAL+ LIVE 2" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",CANAL+ LIVE 2
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/446501.ts
+#EXTINF:-1 tvg-id="live.f0ec9944.ch8.dragon" tvg-name="BR: TNT SPORTS 01 HD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",21:00 | BR: TNT SPORTS 01 HD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/397874.ts
+#EXTINF:-1 tvg-id="live.f0ec9944.ch9.dragon" tvg-name="Blue Sport 2 HD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",Blue Sport 2 HD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/375154.ts
+#EXTINF:-1 tvg-id="live.f0ec9944.ch11.dragon" tvg-name="DIGI Sport 1 HD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",DIGI Sport 1 HD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/352454.ts
+#EXTINF:-1 tvg-id="live.f0ec9944.ch12.dragon" tvg-name="VIP SPORT: DIGI SPORT 1 (RO)" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",21:00 | VIP SPORT: DIGI SPORT 1 (RO)
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/237740.ts
+#EXTINF:-1 tvg-id="live.f0ec9944.ch14.dragon" tvg-name="USA- ELEVEN SPORTS HD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",USA- ELEVEN SPORTS HD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/360687.ts
+#EXTINF:-1 tvg-id="live.f0ec9944.ch15.dragon" tvg-name="ARENA PREMIUM 1 HD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",21:00 | ARENA PREMIUM 1 HD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/355558.ts
+#EXTINF:-1 tvg-id="live.f0ec9944.ch16.dragon" tvg-name="NL: ZIGGO SPORT SELECT FHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",NL: ZIGGO SPORT SELECT FHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/374334.ts
+#EXTINF:-1 tvg-id="live.f0ec9944.ch18.dragon" tvg-name="NL: ZIGGO SPORT VOETBAL FHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",NL: ZIGGO SPORT VOETBAL FHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/374336.ts
+#EXTINF:-1 tvg-id="live.f0ec9944.ch20.dragon" tvg-name="VIP SPORT: ZIGGO SPORT SELECT HD (NL)" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",21:00 | VIP SPORT: ZIGGO SPORT SELECT HD (NL)
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/237697.ts
+#EXTINF:-1 tvg-id="live.f0ec9944.ch21.dragon" tvg-name="Prima Sport 1 FHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",Prima Sport 1 FHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/352467.ts
+#EXTINF:-1 tvg-id="live.f0ec9944.ch23.dragon" tvg-name="SL: Kanal A HD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",21:00 | SL: Kanal A HD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/355503.ts
+#EXTINF:-1 tvg-id="live.2b4ab19d.ch0.dragon" tvg-name="USA- FOX DEPORTES" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",USA- FOX DEPORTES
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/360690.ts
+#EXTINF:-1 tvg-id="live.83064177.ch0.dragon" tvg-name="SPORT KLUB 1 HR HD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",11:00 | SPORT KLUB 1 HR HD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/355549.ts
+#EXTINF:-1 tvg-id="live.83064177.ch1.dragon" tvg-name="Sportdigital Fussball 2 HD WebTV" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",Sportdigital Fussball 2 HD WebTV
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/394883.ts
+#EXTINF:-1 tvg-id="live.83064177.ch2.dragon" tvg-name="Sportdigital Fussball Event 2 HD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",Sportdigital Fussball Event 2 HD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/394886.ts
+#EXTINF:-1 tvg-id="live.ebf265de.ch0.dragon" tvg-name="SPORT KLUB 2 HR HD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",11:00 | SPORT KLUB 2 HR HD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/355550.ts
+#EXTINF:-1 tvg-id="live.ebf265de.ch2.dragon" tvg-name="TR: SPORSMART 2 HDraw" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",TR: SPORSMART 2 HDraw
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/388835.ts
+#EXTINF:-1 tvg-id="live.1de97118.ch0.dragon" tvg-name="SPORT KLUB 3 HR HD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",13:15 | SPORT KLUB 3 HR HD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/355551.ts
+#EXTINF:-1 tvg-id="live.60d00b29.ch0.dragon" tvg-name="IT: ITALIA 2" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",IT: ITALIA 2
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/388567.ts
+#EXTINF:-1 tvg-id="live.60d00b29.ch1.dragon" tvg-name="HEVC FHD LFC" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",HEVC FHD LFC
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/361862.ts
+#EXTINF:-1 tvg-id="live.60d00b29.ch2.dragon" tvg-name="ES| ARAGON TV FHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",ES| ARAGON TV FHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/445908.ts
+#EXTINF:-1 tvg-id="live.6ff78c9c.ch2.dragon" tvg-name="Blue Sport 1 HD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",Blue Sport 1 HD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/375153.ts
+#EXTINF:-1 tvg-id="live.ae22848b.ch0.dragon" tvg-name="DAZN 2 HD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",18:45 | DAZN 2 HD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/341325.ts
+#EXTINF:-1 tvg-id="live.1013f274.ch0.dragon" tvg-name="Blue Sport 10 FHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",Blue Sport 10 FHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/375163.ts
+#EXTINF:-1 tvg-id="live.1013f274.ch1.dragon" tvg-name="CANAL+ LIVE 18" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",CANAL+ LIVE 18
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/446503.ts
+#EXTINF:-1 tvg-id="live.1013f274.ch2.dragon" tvg-name="CANAL+ LIVE 8" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",CANAL+ LIVE 8
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/446495.ts
+#EXTINF:-1 tvg-id="live.46931f62.ch0.dragon" tvg-name="Blue Sport 9 FHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",Blue Sport 9 FHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/375162.ts
+#EXTINF:-1 tvg-id="live.46931f62.ch1.dragon" tvg-name="HU: M4 Sport HD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",18:45 | HU: M4 Sport HD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/442206.ts
+#EXTINF:-1 tvg-id="live.46931f62.ch2.dragon" tvg-name="Scottish Prem : Rangers TV" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",Scottish Prem : Rangers TV
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/362072.ts
+#EXTINF:-1 tvg-id="live.46931f62.ch3.dragon" tvg-name="UK: TNT Sports 4 HD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",UK: TNT Sports 4 HD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/396285.ts
+#EXTINF:-1 tvg-id="live.1d1ee0ab.ch0.dragon" tvg-name="Blue Sport 11 HD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",Blue Sport 11 HD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/375164.ts
+#EXTINF:-1 tvg-id="live.1d1ee0ab.ch2.dragon" tvg-name="DIGI Sport 2 HD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",DIGI Sport 2 HD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/352456.ts
+#EXTINF:-1 tvg-id="live.1d1ee0ab.ch3.dragon" tvg-name="VIP SPORT: DIGI SPORT 2 (RO)" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",18:45 | VIP SPORT: DIGI SPORT 2 (RO)
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/237741.ts
+#EXTINF:-1 tvg-id="live.1d1ee0ab.ch5.dragon" tvg-name="CANAL+ LIVE 19" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",CANAL+ LIVE 19
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/446502.ts
+#EXTINF:-1 tvg-id="live.1d1ee0ab.ch6.dragon" tvg-name="CANAL+ LIVE 9" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",CANAL+ LIVE 9
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/446494.ts
+#EXTINF:-1 tvg-id="live.1d1ee0ab.ch7.dragon" tvg-name="Digi 4K" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",Digi 4K
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/352453.ts
+#EXTINF:-1 tvg-id="live.b36cc2f2.ch2.dragon" tvg-name="Blue Sport 13 HD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",Blue Sport 13 HD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/375166.ts
+#EXTINF:-1 tvg-id="live.b36cc2f2.ch5.dragon" tvg-name="PL: Polsat Sport Extra 2 HDraw" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",PL: Polsat Sport Extra 2 HDraw
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/462852.ts
+#EXTINF:-1 tvg-id="live.d8241824.ch0.dragon" tvg-name="TR: TRT 1 FHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",TR: TRT 1 FHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/386169.ts
+#EXTINF:-1 tvg-id="live.d8241824.ch4.dragon" tvg-name="TR: TRT 1 HDraw²" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",TR: TRT 1 HDraw²
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/386136.ts
+#EXTINF:-1 tvg-id="live.62e746cf.ch0.dragon" tvg-name="Blue Sport 12 HD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",Blue Sport 12 HD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/375165.ts
+#EXTINF:-1 tvg-id="live.62e746cf.ch1.dragon" tvg-name="AT: Servus TV HD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",AT: Servus TV HD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/394305.ts
+#EXTINF:-1 tvg-id="live.62e746cf.ch3.dragon" tvg-name="ServusTV AT HDraw" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",ServusTV AT HDraw
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/394266.ts
+#EXTINF:-1 tvg-id="live.62e746cf.ch5.dragon" tvg-name="ServusTV AT HDraw²" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",ServusTV AT HDraw²
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/394267.ts
+#EXTINF:-1 tvg-id="live.e7c5f019.ch1.dragon" tvg-name="Blue Sport 14 HD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",Blue Sport 14 HD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/375167.ts
+#EXTINF:-1 tvg-id="live.e7c5f019.ch11.dragon" tvg-name="PL: Polsat Sport Extra 1 HDraw" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",PL: Polsat Sport Extra 1 HDraw
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/462850.ts
+#EXTINF:-1 tvg-id="live.d5341d64.ch15.dragon" tvg-name="TR: FB TV SDraw" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",TR: FB TV SDraw
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/388840.ts
+#EXTINF:-1 tvg-id="live.d5341d64.ch16.dragon" tvg-name="TR: FB TV SDraw²" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",TR: FB TV SDraw²
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/388841.ts
+#EXTINF:-1 tvg-id="live.46d64461.ch0.dragon" tvg-name="IT: Sky Sport Calcio FHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",IT: Sky Sport Calcio FHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/348896.ts
+#EXTINF:-1 tvg-id="live.131dbf8c.ch7.dragon" tvg-name="PL: Polsat Sport Extra 3 HD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",PL: Polsat Sport Extra 3 HD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/462851.ts
+#EXTINF:-1 tvg-id="live.131dbf8c.ch9.dragon" tvg-name="PL: Polsat Sport Extra 3 HDraw²" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",PL: Polsat Sport Extra 3 HDraw²
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/462847.ts
+#EXTINF:-1 tvg-id="live.131dbf8c.ch11.dragon" tvg-name="NO: V sport 3 HD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",NO: V sport 3 HD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/441165.ts
+#EXTINF:-1 tvg-id="live.2d9ecf22.ch0.dragon" tvg-name="Blue Sport 16 HD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",Blue Sport 16 HD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/375169.ts
+#EXTINF:-1 tvg-id="live.2d9ecf22.ch1.dragon" tvg-name="ARENA SPORT 8 HR HD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",21:00 | ARENA SPORT 8 HR HD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/355578.ts
+#EXTINF:-1 tvg-id="live.2d9ecf22.ch4.dragon" tvg-name="SPORT TV 5 HD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",21:00 | SPORT TV 5 HD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/341321.ts
+#EXTINF:-1 tvg-id="live.2d9ecf22.ch5.dragon" tvg-name="VIP SPORT: SPORT TV 5 (PT)" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",21:00 | VIP SPORT: SPORT TV 5 (PT)
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/237685.ts
+#EXTINF:-1 tvg-id="live.2d9ecf22.ch6.dragon" tvg-name="PORTO CANAL HD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",PORTO CANAL HD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/341205.ts
+#EXTINF:-1 tvg-id="live.3d1f680a.ch3.dragon" tvg-name="CANAL+ LIVE 1" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",CANAL+ LIVE 1
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/446512.ts
+#EXTINF:-1 tvg-id="live.3d1f680a.ch4.dragon" tvg-name="CANAL+ LIVE 10" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",CANAL+ LIVE 10
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/446511.ts
+#EXTINF:-1 tvg-id="live.3d1f680a.ch5.dragon" tvg-name="CANAL+ LIVE 11" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",CANAL+ LIVE 11
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/446510.ts
+#EXTINF:-1 tvg-id="live.3d1f680a.ch6.dragon" tvg-name="CANAL+ LIVE 12" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",CANAL+ LIVE 12
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/446509.ts
+#EXTINF:-1 tvg-id="live.c9fea9ee.ch1.dragon" tvg-name="Blue Sport 17 HD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",Blue Sport 17 HD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/375170.ts
+#EXTINF:-1 tvg-id="live.3c7b3c70.ch0.dragon" tvg-name="AR- Bein Sports:HD5" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",AR- Bein Sports:HD5
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/396561.ts
+#EXTINF:-1 tvg-id="live.3c7b3c70.ch2.dragon" tvg-name="AR- Bein Sports:HD6" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",AR- Bein Sports:HD6
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/396558.ts
+#EXTINF:-1 tvg-id="live.3c7b3c70.ch4.dragon" tvg-name="AR- Bein Sports:HD7" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",AR- Bein Sports:HD7
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/396557.ts
+#EXTINF:-1 tvg-id="live.3c7b3c70.ch6.dragon" tvg-name="US: BEIN SPORTS" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",US: BEIN SPORTS
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/376164.ts
+#EXTINF:-1 tvg-id="live.3c7b3c70.ch7.dragon" tvg-name="US: BEIN SPORTS 4" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",US: BEIN SPORTS 4
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/376163.ts
+#EXTINF:-1 tvg-id="live.3c7b3c70.ch8.dragon" tvg-name="US: BEIN SPORTS 5" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",US: BEIN SPORTS 5
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/376162.ts
+#EXTINF:-1 tvg-id="live.3c7b3c70.ch9.dragon" tvg-name="US: BEIN SPORTS 6" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",US: BEIN SPORTS 6
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/376161.ts
+#EXTINF:-1 tvg-id="live.3c7b3c70.ch10.dragon" tvg-name="US: BEIN SPORTS 7" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",US: BEIN SPORTS 7
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/376160.ts
+#EXTINF:-1 tvg-id="live.3c7b3c70.ch11.dragon" tvg-name="US: BEIN SPORTS 8" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",US: BEIN SPORTS 8
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/376159.ts
+#EXTINF:-1 tvg-id="live.3c7b3c70.ch12.dragon" tvg-name="USA- BEIN SPORT USA" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",USA- BEIN SPORT USA
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/360684.ts
+#EXTINF:-1 tvg-id="live.7b6fd4a7.ch16.dragon" tvg-name="HU: Sport 2 HU" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",18:45 | HU: Sport 2 HU
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/442123.ts
+#EXTINF:-1 tvg-id="live.7b6fd4a7.ch20.dragon" tvg-name="Prima Sport 2 FHD" tvg-logo="https://kaot.github.io/iptv-playlists/transparent_96x96.png" group-title="🔴 LIVE SPORT (Osprey)",Prima Sport 2 FHD
+http://vennetv.cx/live/8RYm8Fwq7h/tRJ9TAaWga/352469.ts
