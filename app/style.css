@@ -346,3 +346,7 @@ html{overscroll-behavior-y:contain}#ptr{position:fixed;left:50%;top:calc(env(saf
 body[data-full] #toast{top:calc(14px + env(safe-area-inset-top));bottom:auto;max-width:calc(100vw - 150px)}
 #nvp [hidden]{display:none!important}
 .nv2{display:grid;grid-template-columns:1.5fr 1fr;gap:8px;margin-bottom:8px}.nv2 .nvb{margin:0}
+/* margini iPhone: linia de sistem este deja inclusă în spațiul de jos */
+@media(max-width:900px){:root{--sb:max(12px,calc(env(safe-area-inset-bottom) - 10px))}.mb{bottom:var(--sb)}#nvp,.mapp.fs.pk #vp{bottom:var(--sb)}
+body::after{content:"";position:fixed;z-index:39;left:0;right:0;bottom:0;height:calc(var(--sb) + 44px);pointer-events:none;background:linear-gradient(transparent,light-dark(#e9eeea,#0f1412) 62%)}body[data-full]::after{display:none}}
+@media(max-width:900px) and (display-mode:standalone){.top{top:calc(18px + env(safe-area-inset-top));margin-top:18px}}
