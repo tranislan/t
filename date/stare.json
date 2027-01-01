@@ -1,0 +1,18 @@
+{
+ "matchday": {
+  "f": "matchday.bin",
+  "x": "matchday-fix.bin",
+  "hx": "41eeb66f30d7d345df85",
+  "h": "f57e6439244685c047ec",
+  "hd": "cad89924c0f3ca122fd4",
+  "at": "2027-01-01T20:27:04.623Z"
+ },
+ "hub": {
+  "f": "hub.bin",
+  "x": "hub-fix.bin",
+  "hx": "f3a9a4ca9dc7dfdb4b94",
+  "h": "2af479175aff6e3cd44d",
+  "hd": "b9095552b92b73ad88e8",
+  "at": "2027-01-01T20:27:04.721Z"
+ }
+}
