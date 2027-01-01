@@ -50,7 +50,7 @@ function navOn(){ // după fiecare desenare a hărții
 function navUi(){
   if(!NAV||!$('#nvp'))return;const v=V[NAV.k],s=navS(),off=navOff(),g=NAV.gps,A={car:navLeft('car'),foot:navLeft('foot')},[km,l]=A[NAV.md],end=g?navKm(g.p,navEnd(v))<.12:v.km-s<.05;
   for(const k in A){const b=$('#nv-'+k);b.innerHTML=navDur(A[k][1]);b.closest('button').setAttribute('aria-pressed',NAV.md===k)}
-  $('#nv-m').innerHTML=end?'Sosire':navDur(l);$('#nv-d').textContent=nr(km,1)+' km';
+  $('#nvp').dataset.e=end?'':l<20?'g':l<=40?'o':'r';$('#nv-m').innerHTML=end?'Sosire':navDur(l);$('#nv-d').textContent=nr(km,1)+' km';
   const T=n=>new Date(n).toISOString().slice(11,16);const ar=new Date(Date.now()+l*6e4).toISOString(),dz1=ar.slice(0,10);$('#nv-a').textContent=(dz1!==new Date().toISOString().slice(0,10)?`${+dz1.slice(8)} ${ms(dz1)}, `:'')+ar.slice(11,16);
   const o=$('#nv-o'),lv=NAV.m&&ts(NAV.m)-(MSOS+l)*6e4;if(o)o.textContent=l<360&&lv>Date.now()?`. Plecare recomandată la ${T(lv)}.`:'.';
   $('#nv-l').href=maps(v).replace('driving',NAV.md==='foot'?'walking':'driving');

@@ -99,7 +99,7 @@ const mtr=p=>`<span class="mtr"><i style="width:${Math.max(0,Math.min(100,p))}%"
 
 /* ---------- hartă ---------- */
 // navigarea cu GPS rulează pe pagina ei; în aplicația instalată se deschide în aceeași fereastră
-const live=(k,c)=>window.MDW?`<a class="${c}" href="../live/?b=1&k=${k}">${ic('nav',16)}Navigare live</a>`:`<a class="${c}" target="_blank" rel="noopener" href="https://tranislan.github.io/t/live/?k=${k}">${ic('nav',16)}Navigare live</a>`;
+const live=(k,c)=>window.MDW?`<a class="${c}" href="../live/?b=1&k=${k}${(m=>m?`&t=${m.d}T${m.t}`:'')(fut().find(m=>m.v===k&&m.d>=iso(now())))}">${ic('nav',16)}Navigare live</a>`:`<a class="${c}" target="_blank" rel="noopener" href="https://tranislan.github.io/t/live/?k=${k}">${ic('nav',16)}Navigare live</a>`;
 const PX=lo=>(lo+24.6)*4340,PY=la=>(65.3-la)*10000,HOME=window.MDH||[-21.94,64.147];
 const VB={vest:[-24.1,65.06,-20.62,63.8],cap:[-22.07,64.192,-21.64,64.030]};
 const fit=(a,b,c,d)=>[PX(a),PY(b),PX(c)-PX(a),PY(d)-PY(b)];

@@ -354,3 +354,6 @@ body::after{content:"";position:fixed;z-index:39;left:0;right:0;bottom:0;height:
 #sbar{position:fixed;inset:0 0 auto;height:calc(env(safe-area-inset-top)*1.15);z-index:190;pointer-events:none;background:linear-gradient(#0f141270,#0f14124d 45%,#0f14121a 78%,#0f141200)}
 .mapp.fs :is(.zv,.mb1){top:calc(12px + env(safe-area-inset-top))}
 @media(max-width:900px){dialog,dialog.sm,dialog.dr{max-height:calc(100dvh - max(40px,env(safe-area-inset-top) + 8px))}dialog.dr{height:calc(100dvh - max(40px,env(safe-area-inset-top) + 8px))}}
+#nvp[data-e=g] .nvk>b{color:light-dark(#1f7a3d,#5fd68a)}#nvp[data-e=o] .nvk>b{color:light-dark(#b45309,#ffb454)}#nvp[data-e=r] .nvk>b{color:light-dark(#c62f2f,#ff7b74)}
+/* navigarea live, peste aplicație */
+#liv{position:fixed;inset:0;z-index:210;width:100%;height:100dvh;border:0;background:light-dark(#e8eff3,#11181b)}body[data-liv]{overflow:hidden}#sfp{position:fixed;visibility:hidden;pointer-events:none;width:0;padding-top:env(safe-area-inset-top);height:env(safe-area-inset-bottom);box-sizing:content-box}
