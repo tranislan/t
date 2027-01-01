@@ -29,8 +29,11 @@ function build(){
   const m=new Map(B.matches.map(x=>[x.id,{...x}]));
   for(const[id,p]of Object.entries(PATCH)){if(p.del){m.delete(id);continue}m.set(id,{...(m.get(id)||{}),...p,id})}
   M=[...m.values()].filter(x=>x.d&&x.h&&x.a).map(x=>({...x,fee:+x.fee||0,tr:+x.tr||0,km:+x.km||0,tx:+x.tx||0,tot:(+x.fee||0)+(+x.tr||0),lv:x.lv||'cup',hc:x.hc||x.h,ac:x.ac||x.a,lh:xlg(x.lh,x.h),la:xlg(x.la,x.a)}));
-  M.sort((a,b)=>ts(a)-ts(b));lgi();
+  M.sort((a,b)=>ts(a)-ts(b));lgi();avo();
 }
+// avertismentul de oră se recalculează: dispare când ora din aplicație este cea de pe KSÍ
+function avo(){for(const m of M){const i=LG?.mk?.[m.id]?.[0],n=i&&(LG.next||[]).find(r=>r[8]===i),k=n?n[1]:m.kt,d=n?n[0]:m.d;if(!k||m.warn&&!/^(Oră|Dată) diferită/.test(m.warn))continue;m.warn=!['approved','proposed'].includes(st(m))?'':d!==m.d?`Dată diferită: ${m.d.slice(8)}.${m.d.slice(5,7)} în aplicație, ${d.slice(8)}.${d.slice(5,7)} pe KSÍ. De confirmat înainte de pre-match check.`:k!==m.t?`Oră diferită: ${m.t} în aplicație, ${k} pe KSÍ. De confirmat înainte de pre-match check.`:''}}
+
 const done=a=>a.filter(m=>st(m)==='done'),fut=()=>M.filter(m=>['approved','proposed'].includes(st(m))),wS=a=>a.filter(m=>m.s&&m.s.length===2);
 const road=m=>V[m.v]?.km,rt=m=>road(m)?2*road(m):0;
 const norm=s=>String(s).toLowerCase().replace(/ð/g,'d').replace(/þ/g,'th').replace(/æ/g,'ae').normalize('NFD').replace(/[\u0300-\u036f]/g,'');
@@ -447,7 +450,7 @@ const ACT={...PLUS,
   pick:b=>picker(b.dataset.k),fx(b){F[b.dataset.k]='';saveU();keep(render)},lv(b){F={...F0,lv:b.dataset.k};saveU();go('meciuri')},ns(){F={...F0,st:'ns'};saveU();go('meciuri')},
   u(b){U[b.dataset.k]=b.dataset.v;saveU();keep(render)},mv(b){mv(+b.dataset.n);saveU();keep(render)},day(b){U.cur=b.dataset.d;U.cal='luna';saveU();render()},
   mon(b){F={...F0,mo:b.dataset.k};saveU();go('meciuri')},led(b){F={...F,mo:b.dataset.k};U.dec='';saveU();keep(render);$('#dec')?.scrollIntoView({block:'start'})},pay:b=>payForm(b.dataset.k),lo(){F={...F0};U.dec='lo';saveU();go('financiar');setTimeout(()=>$('#dec')?.scrollIntoView(),90)},
-  ven(b){const k=b.dataset.k;if(dlg.open)dlg.close();if(route()==='harta'&&$(`#vp`)&&list().some(m=>m.v===k))return pickV(k);F={...F0};U.vsel=k;MAPV=null;saveU();go('harta');scrollTo(0,0)},vall(){pickV('')},nav(b){navOpen(b.dataset.k)},nvx(){navClose()},nvp(){NAV.t0?navPause():navGo();navUi()},nvf(){navView()},nvd(b){navMode(b.dataset.k)},nvg(){navAsk()},xfon(){save('matchday-date.json',JSON.stringify({app:'matchday',v:1,at:new Date().toISOString(),home:HOME,data:B,ligi:LG,vreme:WX,distante:DMX,calendar:CAL,PATCH,PAY}),'application/json')},xupd(){window.MDW?.sync()},full(){full(!FS)},vp(){U.np=!U.np;saveU();$('.mapp').classList.toggle('np',!!U.np);MAPI?.soon()},bulk,
+  ven(b){const k=b.dataset.k;if(dlg.open)dlg.close();if(route()==='harta'&&$(`#vp`)&&list().some(m=>m.v===k))return pickV(k);F={...F0};U.vsel=k;MAPV=null;saveU();go('harta');scrollTo(0,0)},vall(){pickV('')},nav(b){navOpen(b.dataset.k)},nvx(){navClose()},nvp(){NAV.t0?navPause():navGo();navUi()},nvf(){navView()},nvd(b){navMode(b.dataset.k)},nvg(){navAsk()},xfon(){save('matchday-date.json',JSON.stringify({app:'matchday',v:1,at:new Date().toISOString(),home:HOME,data:B,ligi:LG,vreme:WX,distante:DMX,calendar:CAL,PATCH,PAY}),'application/json')},xupd(){window.MDW?.sync()},xsyn(){window.MDW?.syn()},full(){full(!FS)},vp(){U.np=!U.np;saveU();$('.mapp').classList.toggle('np',!!U.np);MAPI?.soon()},bulk,
   clas(){U.ech='clas';saveU();go('echipe');scrollTo(0,0)},club:b=>club(b.dataset.c),tf(b){F={...F0,tm:b.dataset.c};saveU();go('meciuri')},cq(b){F={...F0,q:b.dataset.c};saveU();go('meciuri')},
   edit:b=>form(b.dataset.k),async undo(b){await put('matches',b.dataset.k,null);dlg.close();toast('Datele inițiale au fost restabilite.')},
   async nt(b){const id=b.dataset.k;if(await put('matches',id,{...(PATCH[id]||{}),my:$('#nt').value}))toast('Notița a fost salvată.')},
@@ -488,7 +491,7 @@ async function desk(){try{const d=await claude.use('desktop');if(!d)return;
 /* ---------- pornire ---------- */
 (async()=>{
   try{[B,COAST]=await Promise.all(['data.json','coast.json'].map(f=>fetch(f).then(r=>{if(!r.ok)throw Error(f);return r.json()})))}catch(e){$('#view').innerHTML='<p class="empty">Datele nu au putut fi încărcate. Este necesară reîncărcarea paginii.</p>';return}
-  V=B.venues;fetch('ligi.json').then(r=>r.ok?r.json():null).then(x=>{if(x){LG=x;lgi();render()}}).catch(()=>{});for(const[f,s]of[['vreme.json',x=>WX=x],['distante.json',x=>DMX=x],['calendar.json',x=>CAL=x]])fetch(f).then(r=>r.ok?r.json():null).then(x=>{if(x){s(x);render()}}).catch(()=>{});const l={...ls.get('cache',{}),...ls.get('local',{})};PATCH=l.PATCH||{};PAY=l.PAY||{};RFT=hhm();build();render();
+  V=B.venues;fetch('ligi.json').then(r=>r.ok?r.json():null).then(x=>{if(x){LG=x;lgi();avo();render()}}).catch(()=>{});for(const[f,s]of[['vreme.json',x=>WX=x],['distante.json',x=>DMX=x],['calendar.json',x=>CAL=x]])fetch(f).then(r=>r.ok?r.json():null).then(x=>{if(x){s(x);render()}}).catch(()=>{});const l={...ls.get('cache',{}),...ls.get('local',{})};PATCH=l.PATCH||{};PAY=l.PAY||{};RFT=hhm();build();render();
   if(!window.claude?.use)return;
   desk();
   claude.use('downloads').then(x=>dl=x).catch(()=>{});

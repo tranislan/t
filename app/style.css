@@ -349,4 +349,8 @@ body[data-full] #toast{top:calc(14px + env(safe-area-inset-top));bottom:auto;max
 /* margini iPhone: linia de sistem este deja inclusă în spațiul de jos */
 @media(max-width:900px){:root{--sb:max(12px,calc(env(safe-area-inset-bottom) - 10px))}.mb{bottom:var(--sb)}#nvp,.mapp.fs.pk #vp{bottom:var(--sb)}
 body::after{content:"";position:fixed;z-index:39;left:0;right:0;bottom:0;height:calc(var(--sb) + 44px);pointer-events:none;background:linear-gradient(transparent,light-dark(#e9eeea,#0f1412) 62%)}body[data-full]::after{display:none}}
-@media(max-width:900px) and (display-mode:standalone){.top{top:calc(18px + env(safe-area-inset-top));margin-top:18px}}
+@media(max-width:900px) and (display-mode:standalone){.top{top:max(18px,calc(4px + env(safe-area-inset-top)));margin-top:max(18px,calc(4px + env(safe-area-inset-top)))}}
+
+#sbar{position:fixed;inset:0 0 auto;height:calc(env(safe-area-inset-top)*1.15);z-index:190;pointer-events:none;background:linear-gradient(#0f141270,#0f14124d 45%,#0f14121a 78%,#0f141200)}
+.mapp.fs :is(.zv,.mb1){top:calc(12px + env(safe-area-inset-top))}
+@media(max-width:900px){dialog,dialog.sm,dialog.dr{max-height:calc(100dvh - max(40px,env(safe-area-inset-top) + 8px))}dialog.dr{height:calc(100dvh - max(40px,env(safe-area-inset-top) + 8px))}}
