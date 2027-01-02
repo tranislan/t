@@ -356,4 +356,5 @@ body::after{content:"";position:fixed;z-index:39;left:0;right:0;bottom:0;height:
 @media(max-width:900px){dialog,dialog.sm,dialog.dr{max-height:calc(100dvh - max(40px,env(safe-area-inset-top) + 8px))}dialog.dr{height:calc(100dvh - max(40px,env(safe-area-inset-top) + 8px))}}
 #nvp[data-e=g] .nvk>b{color:light-dark(#1f7a3d,#5fd68a)}#nvp[data-e=o] .nvk>b{color:light-dark(#b45309,#ffb454)}#nvp[data-e=r] .nvk>b{color:light-dark(#c62f2f,#ff7b74)}
 /* navigarea live, peste aplicație */
-#liv{position:fixed;inset:0;z-index:185;width:100%;height:100dvh;border:0;background:none}#gate~#liv{z-index:210}body[data-liv]{overflow:hidden}#sfp{position:fixed;visibility:hidden;pointer-events:none;width:0;padding-top:env(safe-area-inset-top);height:env(safe-area-inset-bottom);box-sizing:content-box}
+#liv{position:absolute;left:0;z-index:210;width:100%;height:100dvh;border:0;background:none}/* iOS acoperă zona ceasului cu o bandă opacă dacă sus stă un element fixat: în navigare nu rămâne niciunul */
+body[data-liv]>:not(#liv,#sfp){visibility:hidden!important}body[data-liv]::before,body[data-liv]::after,body[data-liv] .main::before{content:none!important;display:none}body[data-liv] #sbar{display:none}#sfp{position:fixed;visibility:hidden;pointer-events:none;width:0;padding-top:env(safe-area-inset-top);height:env(safe-area-inset-bottom);box-sizing:content-box}
