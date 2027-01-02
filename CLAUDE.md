@@ -25,10 +25,10 @@ Repo PUBLIC, servit prin GitHub Pages la `https://tranislan.github.io/t/`. Utili
 Utilizatorul lucrează în versiunea de pe GitHub, pe Mac și pe iPhone. Versiunea din Claude este sursa datelor preluate automat (vreme, drumuri, clasamente, portal).
 
 ## Zona de sus pe iPhone
-iOS estompează singur zona ceasului și încă circa 40 px sub ea; nu se poate opri din pagină. Un element `position:fixed` lipit de marginea de sus o transformă în bandă opacă. De aceea navigarea stă într-un iframe `position:absolute`, iar cardul de indicații începe sub zona estompată (`.ios`, `--sx` în `live/index.html`).
+iOS estompează singur zona ceasului și încă circa 40 px sub ea; nu se poate opri din pagină. Un element `position:fixed` lipit de marginea de sus o transformă în bandă opacă. De aceea navigarea stă într-un iframe `position:absolute`, iar cardul de indicații începe sub zona estompată (`.ios`, `--sx` în `live/index.html`). Iconul utilizatorului a fost instalat cu bara `default`: pagina începe sub ceas, `env(safe-area-inset-top)` este 0, iar în zona ceasului se vede doar conținut derulat. `LIV.sus()` din `shell.js` ridică harta cu acea înălțime.
 
 ## La fiecare versiune nouă
-Se schimbă valoarea `V` din `sw.js` al aplicației modificate; altfel dispozitivele păstrează versiunea veche. Un fișier nou se adaugă și în lista `A`. Aplicația se reîncarcă singură după ce găsește versiunea nouă.
+Se rulează `python3 unelte/versiune.py`: schimbă versiunile din `sw.js` și adresa navigării; altfel dispozitivele păstrează versiunea veche. Un fișier nou se adaugă și în lista `A`. Aplicația se reîncarcă singură după ce găsește versiunea nouă.
 
 ## Aplicație nouă
 - **Cu date private**: folder nou aici, cu `date/sinc.js`, după modelul `hub/shell.js`; verificare minimă a datelor în `publica.mjs`.
