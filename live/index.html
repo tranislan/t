@@ -48,7 +48,7 @@ const IC={car:'<svg viewBox="0 0 24 24"><path fill="currentColor" fill-rule="eve
 const QS=new URLSearchParams(location.search),BK=QS.has('b')?'../app/#harta':'',bq=BK?'&b=1':'';
 // în aplicația Matchday pagina rulează într-o fereastră peste aplicație: marginile ecranului și închiderea vin de acolo
 const APP=(()=>{try{return parent!==self&&parent.LIV||null}catch{return null}})(),K0=QS.get('k'),T0=Date.parse((QS.get('t')||'')+'Z')||0,SOS=45;
-if(APP){const f=()=>{const s=APP.safe(),r=document.documentElement.style;r.setProperty('--st',s.t+'px');r.setProperty('--sd',s.b+'px')};f();addEventListener('resize',f);document.addEventListener('click',e=>{if(e.target.closest('.bk')){e.preventDefault();APP.close()}})}
+if(APP){document.getElementById('sbar')?.remove();const f=()=>{const s=APP.safe(),r=document.documentElement.style;r.setProperty('--st',s.t+'px');r.setProperty('--sd',s.b+'px')};f();addEventListener('resize',f);document.addEventListener('click',e=>{if(e.target.closest('.bk')){e.preventDefault();APP.close()}})}
 let me=null,acc=0,err=0,K='',md='car',R={},busy={},last={},bad=0,wid=null,lock=null;
 let go=false,fol=false,north=false,bias=0,comp=null; // go: navigare pornită, fol: camera urmează punctul, north: nordul sus, bias: zoom ales de om
 let fx=null,pos=null,S=0,hd=0,spd=0,onr=false; // fx: ultima poziție GPS, pos: poziția afișată, S: km pe rută
