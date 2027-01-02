@@ -24,6 +24,9 @@ Repo PUBLIC, servit prin GitHub Pages la `https://tranislan.github.io/t/`. Utili
 
 Utilizatorul lucrează în versiunea de pe GitHub, pe Mac și pe iPhone. Versiunea din Claude este sursa datelor preluate automat (vreme, drumuri, clasamente, portal).
 
+## Zona de sus pe iPhone
+iOS estompează singur zona ceasului și încă circa 40 px sub ea; nu se poate opri din pagină. Un element `position:fixed` lipit de marginea de sus o transformă în bandă opacă. De aceea navigarea stă într-un iframe `position:absolute`, iar cardul de indicații începe sub zona estompată (`.ios`, `--sx` în `live/index.html`).
+
 ## La fiecare versiune nouă
 Se schimbă valoarea `V` din `sw.js` al aplicației modificate; altfel dispozitivele păstrează versiunea veche. Un fișier nou se adaugă și în lista `A`. Aplicația se reîncarcă singură după ce găsește versiunea nouă.
 
